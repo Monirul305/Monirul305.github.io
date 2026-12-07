@@ -1,12 +1,12 @@
 \documentclass[a4paper,11pt]{article}
 
 \usepackage[utf8]{inputenc}
-\usepackage[margin=0.85in]{geometry}
+\usepackage[margin=0.8in]{geometry}
 \usepackage[hidelinks]{hyperref}
 \usepackage{parskip}
 \usepackage{microtype}
 
-\setlength{\parskip}{5pt}
+\setlength{\parskip}{4.5pt}
 \setlength{\parindent}{0pt}
 \urlstyle{rm}
 
@@ -19,39 +19,40 @@
   {\small
     \href{mailto:monirulislam.acad@gmail.com}{monirulislam.acad@gmail.com}
     ~$\vert$~ \href{https://Monirul305.github.io}{Portfolio}
-    ~$\vert$~ \href{https://scholar.google.com/citations?user=m-6T5FgAAAAJ&hl=en}{Google Scholar}
     ~$\vert$~ \href{https://github.com/Monirul305}{GitHub}
   }
 \end{center}
-\vspace{2pt}
+\vspace{1pt}
 \hrule
-\vspace{8pt}
+\vspace{7pt}
 
 %============================ INTRO ============================
-I work on the reliability of multi-robot systems that operate in dense,
-human-occupied environments. Over three years of R\&D at Cybernetics Hi-Tech
-Solutions I have designed, built, and field-deployed several such systems --- a
-production three-robot AGV fleet, indigenous EOD ground robots, and a mobile
-manipulator --- and one theme recurs across all of them: a coordination layer
-that is empirically robust but methodologically thin. It works because every
-anticipated failure mode was engineered around, not because its safety can be
-stated as a guarantee. Closing that gap is what I want to spend a PhD on.
+I work on the reliability of robots that operate among people, outside the lab.
+Over three years of R\&D at Cybernetics Hi-Tech Solutions I have led the
+engineering of systems that run in the field --- a three-robot AGV fleet in
+production at a garment factory, and EOD ground robots now in service abroad ---
+and built the control software of a six-DOF mobile manipulator. One theme recurs
+across all of them: the layer that keeps them safe is empirically robust but
+methodologically thin. It works because every anticipated failure mode was
+engineered around, not because its safety can be stated as a guarantee. Closing
+that gap is what I want to spend a PhD on.
 % TAILORING: insert one sentence here naming this professor's work, e.g.
-% "Your group's work on <topic> connects directly to the coordination and
-% safety questions below."
+% "Your group's work on <topic> connects directly to the questions below."
 
 %======================= CONTRIBUTION 1 ========================
-\textbf{Decentralized multi-robot coordination, deployed in production.} My
-primary contribution is the coordination scheme behind a three-robot AGV fleet
-that has run for months without a collision in a live garment factory, sharing
-the floor with hundreds of workers under no physical barriers. It is a
-decentralized, prioritized multi-agent path-finding (MAPF) design: each robot
-plans its own path with A\textsuperscript{*} and publishes it as timestamped
-grid-cell reservations that peers treat as spatiotemporal constraints under
-vertex-, swap-, and target-conflict checks, while a fail-closed coordinator
-handles dispatch, mutual exclusion, and deadlock recovery. The scheme sits in
-the cooperative-A\textsuperscript{*}\,/\,prioritized-planning family, and its
-limitations are exactly the questions I find interesting: priorities are
+\textbf{Decentralized multi-robot coordination, deployed in production.} I was
+the lead engineer of a three-robot AGV fleet that has run for months without a
+collision in a live garment factory, sharing a 30-line sewing floor with hundreds
+of workers and no physical barriers. I designed its architecture, the FleetCore coordinator and
+the distributed A\textsuperscript{*} planner, and led commissioning, on ROS~2.
+It is a decentralized, prioritized multi-agent path-finding (MAPF) design: each
+robot plans its own path and publishes it as timestamped grid-cell reservations
+that peers treat as spatiotemporal constraints under vertex-, swap-, and
+target-conflict checks, while the coordinator handles dispatch, mutual
+exclusion, and deadlock recovery. It fails closed on missing information: a
+robot that cannot obtain an active peer's reserved path waits until it does or
+the peer is declared inactive. Its limitations, typical of prioritized
+planning, are exactly the questions I find interesting: priorities are
 inherited from dispatch order rather than searched, completeness is not
 guaranteed, and ``safe'' currently means ``no anticipated failure has
 occurred,'' not a characterized bound. (First-author manuscript in preparation.)
@@ -59,41 +60,47 @@ occurred,'' not a characterized bound. (First-author manuscript in preparation.)
 %======================= CONTRIBUTION 2 ========================
 \textbf{Estimation and the embedded substrate that coordination depends on.}
 Reliable coordination rests on layers beneath it that are usually assumed rather
-than characterized, and I have built those layers directly. For localization I
-designed a five-state extended Kalman filter that fuses wheel odometry with
-fiducial camera fixes; velocity-bias states absorb systematic encoder drift over
-long, feature-poor corridors, and a rewind-and-replay step applies each delayed
-camera measurement at its true timestamp. At the drive-and-comms layer, my
-first-author work on GA-tuned bilateral cross-coupled BLDC synchronization drives
-the speed difference between two mismatched motors toward zero from a dedicated
-inter-MCU exchange, cutting inter-motor speed error by 41\,\% in clean-tracking
-RMSE and by 65\,\% under a one-sided load against an independent-drive baseline (submitted); a co-authored fault-tolerant dual-network feedback scheme keeps a
-control loop alive through single-channel failure. These are precisely the
-substrate properties a coordination-layer safety claim has to be able to assume.
+than characterized. For localization I co-designed, with my teammates, a
+five-state extended Kalman filter that fuses wheel odometry with fiducial camera
+fixes; velocity-bias states absorb systematic encoder drift over long,
+feature-poor corridors, and a rewind-and-replay step applies each delayed camera
+measurement at its true timestamp. At the drive layer, my first-author work on
+GA-tuned bilateral cross-coupled BLDC synchronization drives the speed
+difference between two mismatched motors on separate microcontrollers toward
+zero, cutting inter-motor speed error by 41\,\% in clean-tracking RMSE and by
+65\,\% under a one-sided load against an independent-drive baseline (submitted).
+I am also a co-author of a dual-network (RS-485 bus plus TCP/IP uplink) feedback
+design for an eleven-node teleoperated vehicle (submitted). These are precisely
+the substrate properties a coordination-layer safety claim has to be able to
+assume.
 
 %======================= CONTRIBUTION 3 ========================
-\textbf{Manipulation and further systems.} I also wrote a from-scratch
-closed-form inverse-kinematics solver for a six-DOF mobile manipulator ---
-replacing a numerical solver with deterministic, branch-stable solutions and
-handling the home-pose singularity with a smooth-scaling scheme --- and have
-contributed across localization, motion planning, and embedded control on
-drones and other unmanned platforms. Two further works are peer-reviewed
-(an IEEE ICCIT 2024 paper on multi-node RS-485 coordination and an MDPI
-\textit{Micromachines} 2023 paper from my undergraduate device-physics thesis);
-the robotics results above are first- or co-author manuscripts currently in
-preparation or submitted.
+\textbf{Manipulation and field systems.} On a tracked six-DOF mobile
+manipulator I owned the control and software stack, including a from-scratch
+closed-form inverse-kinematics solver that replaced MoveIt's numerical KDL
+solver with deterministic, branch-stable solutions and a smooth-scaling scheme
+through the home-pose singularity; the arm performs open-loop pick-and-place of
+known rigid objects, with no contact modeling yet. I owned the electrical and
+firmware side of two generations of EOD tracked robots (the first to Peru's
+armed forces in 2024, the second to UN peacekeeping in DR Congo in 2025), and
+designed the vision-to-autopilot tracking pipeline of a surveillance drone. Two
+further works are peer-reviewed (an IEEE ICCIT 2024 paper on multi-node RS-485
+communication and an MDPI \textit{Micromachines} 2023 paper from my
+undergraduate device-physics thesis); the robotics results above are first- or
+co-author manuscripts submitted or in preparation.
 
 %======================= DIRECTION ========================
-\textbf{Research direction.} I want to turn coordination layers that empirically
-work into ones with \emph{characterized} safety --- scaled past demonstrative
-fleet sizes and characterized down to the embedded substrate they rely on ---
-using the formal tools that field-deployed engineering rarely produces on its
-own: runtime safety monitors, control-barrier or probabilistic-collision
-arguments, and the MAPF completeness and priority-ordering literature. My
-strength is building and fielding these systems; the formal apparatus is the
-capability I am deliberately seeking a PhD to add. A fuller statement of the
-direction and a concrete first-year plan are on my
-\href{https://Monirul305.github.io/research-statement/}{research statement} page.
-I would welcome the chance to discuss how this fits your group's work.
+\textbf{Research direction.} I want to turn robot systems that empirically work
+into ones with \emph{characterized} safety, characterized down to the embedded
+substrate they rely on. Multi-robot coordination is where I would start:
+scaling past demonstrative fleet sizes with runtime safety monitors,
+control-barrier or probabilistic-collision arguments, and the MAPF completeness
+and priority-ordering literature. The same question carries over to mobile
+manipulation and field robots, which must keep acting on uncertain contact and
+terrain rather than simply stop. My strength is building and fielding these
+systems; the formal apparatus is the capability I am deliberately seeking a PhD
+to add. A fuller statement of the direction and a concrete first-year plan are
+on my \href{https://Monirul305.github.io/research-statement/}{research statement}
+page.
 
 \end{document}

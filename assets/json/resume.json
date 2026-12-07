@@ -6,7 +6,7 @@
     "email": "monirulislam.acad@gmail.com",
     "phone": "",
     "url": "https://Monirul305.github.io",
-    "summary": "Robotics R&D engineer working at the intersection of motion control, autonomous systems, and embedded hardware. R&D Engineer & Team Lead at [Cybernetics Hi-Tech Solutions](https://cyberneticsbd.com), Dhaka. Designed and field-deployed a production 3-robot AGV fleet in a live garment factory, a ROS 2 / MoveIt 2 manipulator stack with a custom closed-form 6-DOF IK solver, and contributed to the Jontro Soinik EOD ROV family (v1 and v2) now in UN Peacekeeping service. B.Sc. in EEE from BUET (CGPA 3.85/4.00, ranked 25 of 189, awarded with Honours). **Seeking PhD positions for Spring or Fall 2027** in robotics, motion control, or autonomous systems.",
+    "summary": "Robotics R&D engineer working at the intersection of motion control, autonomous systems, and embedded hardware. R&D Engineer & Team Lead at [Cybernetics Hi-Tech Solutions](https://cyberneticsbd.com), Dhaka. Designed and field-deployed a production 3-robot AGV fleet in a live garment factory, a ROS 2 / MoveIt 2 manipulator stack with a custom closed-form 6-DOF IK solver, and owned the electrical and firmware side of the Jontro Soinik EOD ROVs (v1 handed over to the Peruvian Armed Forces; v2 in UN peacekeeping service, DR Congo). B.Sc. in EEE from BUET (CGPA 3.85/4.00, ranked 25 of 189, awarded with Honours). **Seeking PhD positions for Fall 2027** in robotics, motion control, or autonomous systems.",
     "location": {
       "address": "",
       "postalCode": "",
@@ -29,14 +29,27 @@
       "location": "Dhaka, Bangladesh",
       "summary": "End-to-end design, development, and production deployment of robotic platforms across mobile manipulation, multi-robot autonomy, EOD ROVs, drones, and industrial manufacturing.",
       "highlights": [
-        "Led design and production deployment of a **3-robot AGV fleet** at The Urmi Group (live RMG facility; a 68 m production corridor shared with several hundred workers, no physical barrier) — ROS 2, custom EKF with AprilTag fiducial fusion, distributed reservation-based path planning, FleetCore coordinator, 3-layer safety architecture. First-ever AGV solution deployed in Bangladesh.",
+        "Architect and team lead of a **3-robot AGV fleet** in production at The Urmi Group (live RMG facility; a 68 m production corridor shared with several hundred workers, no physical barrier) — designed the system architecture, the FleetCore coordinator and the distributed reservation-based path planner on ROS 2, and led commissioning. The EKF with AprilTag fiducial fusion was co-designed with teammates; teammates built the motor-control library and the LiDAR safety layer. First-ever AGV solution deployed in Bangladesh.",
         "Built a **ROS 2 / MoveIt 2 mobile manipulator control stack** for a tracked mobile-manipulation platform (6-DOF arm + gripper, 2-DOF anti-flipper arm, differential-drive base) — custom closed-form 6-DOF analytical IK replacing KDL, singularity-aware smooth scaling, FK-anchored accumulator, MoveIt-planned special commands (return-to-rest, named configs) with per-tick collision validity across arm / anti-flipper / carrier, 5-state FSM. Hardware assembly underway; once field-tested, set for UN peacekeeping deployment.",
-        "Contributed to the **Jontro Soinik EOD ROV family (v1 and v2)** — S-curve arm motion profile (v1), custom multi-drop bus replacing the v1 star topology (v2), differential-drive speed synchronization (v2), BLDC motor synchronization, RS-485 inter-node communication, custom PCB design (Altium / KiCad), 48 V power distribution. v1 deployed in UN Peacekeeping Mission, Mali (2024); v2 set for the Republic of Congo (2025).",
+        "Contributed to the **Jontro Soinik EOD ROV family (v1 and v2)** — S-curve arm motion profile (v1), custom multi-drop bus replacing the v1 star topology (v2), differential-drive speed synchronization (v2), BLDC motor synchronization, RS-485 inter-node communication, custom PCB design (Altium / KiCad), 48 V power distribution. v1 handed over by the Bangladesh Army to the Peruvian Armed Forces (2024); v2 deployed with UN peacekeeping, DR Congo (2025).",
+        "**BSJX1.0 EOD ROV** (UN peacekeeping, Mali, 2023) — post-deployment communications and electrical fixes.",
         "Designed **SD15-N autonomous target-tracking surveillance drone** — YOLOv11n on Raspberry Pi 5 + Pixhawk 2.4.8, real-time bounding-box-to-velocity-command pipeline over MAVLink. 1,000 ft altitude, 15 km range, 20 m/s.",
         "Designed a **50 kg heavy-lift multirotor** — 30 min flight, 15 km comms range, 1.5:1 thrust-to-weight ratio. Custom BMS, propulsion sizing, structural frame analysis. The battery + motor sizing study is published as an interactive in-browser **Drone Battery Optimizer** on the portfolio site.",
         "Designed and manufactured the **CyberMaker Titan550 Pro industrial 3D printer** — CoreXY motion system, 510 × 510 × 550 mm build volume, ±0.02 mm repeatability, Marlin 2.0 firmware.",
         "Delivered the **maiden flight of a VTOL quad-plane prototype** for heavy-lift and long-endurance applications.",
         "Lead engineer with ownership of system architecture, hardware selection, software development, field commissioning, and production handover."
+      ]
+    },
+    {
+      "name": "Comal Technologies (U.S. startup, remote)",
+      "position": "Founding Engineer",
+      "url": "",
+      "startDate": "2026-05",
+      "endDate": "",
+      "location": "Dhaka, Bangladesh",
+      "summary": "",
+      "highlights": [
+        "**BEN smart-home product** (pre-launch). Co-inventor on the U.S. provisional patent application listed below."
       ]
     },
     {
@@ -124,8 +137,8 @@
       "summary": "Dual-network communication for a tele-operated tracked vehicle: one bare-metal STM32 concurrently masters an RS-485 bus over eleven nodes and terminates a W5500 TCP/IP uplink. A discrete-event model of the firmware's scheduling identifies the uplink reply format, not the bus, as dominating telemetry age; a full-state reply cuts 99th-percentile age from 2.1 s to 273 ms. Model predictions; on-vehicle measurement protocol specified. *Co-author.*"
     },
     {
-      "name": "Optimizing Master-Slave Broadcast Communication in Multi-Node Networks Using RS485 Standard",
-      "title": "Optimizing Master-Slave Broadcast Communication in Multi-Node Networks Using RS485 Standard",
+      "name": "Optimizing Master-Slave Broadcast Communication in Multi-Node Network Using RS485 Standard",
+      "title": "Optimizing Master-Slave Broadcast Communication in Multi-Node Network Using RS485 Standard",
       "publisher": "IEEE ICCIT 2024",
       "releaseDate": "2024-12",
       "url": "https://doi.org/10.1109/ICCIT64611.2024.11022430",
@@ -150,9 +163,9 @@
     }
   ],
   "leadership": [
-    "**Team lead, CyberFleet.** Led the three-engineer team that designed and built the production AGV fleet (2024 – present).",
+    "**Team lead, CyberFleet.** Led the three-engineer team that built the production AGV fleet (2024 – present).",
     "**Intern supervision.** Supervises R&D interns at Cybernetics, on open problems rather than closed exercises.",
-    "**Operator training and field hand-over.** Trained receiving Bangladesh Army units on both generations of the Jontro Soinik EOD vehicle."
+    "**Operator training and field hand-over.** Trained Bangladesh Army units on both EOD generations."
   ],
   "awards": [
     {
@@ -237,7 +250,7 @@
     }
   ],
   "languages": [
-    { "language": "English", "fluency": "Professional (IELTS 7.5 / 9 — L 8.5, R 7.5, W 6.5, S 6.5)" },
+    { "language": "English", "fluency": "Professional (IELTS 7.5 / 9 — L 8.5, R 8.0, W 7.0, S 6.5)" },
     { "language": "Bengali", "fluency": "Native" }
   ],
   "interests": [

@@ -14,7 +14,7 @@ profile:
   more_info: >
     <p>📧 <a href="mailto:monirulislam.acad@gmail.com">monirulislam.acad@gmail.com</a></p>
     <p>📍 Dhaka, Bangladesh</p>
-    <p>🎓 Seeking PhD — Spring or Fall 2027</p>
+    <p>🎓 Seeking PhD — Fall 2027</p>
 
 announcements:
   enabled: true
@@ -30,7 +30,7 @@ The research direction I want to take into a PhD is **safe, decentralised coordi
 
 I earned my **B.Sc. in Electrical and Electronic Engineering** from [BUET](https://www.buet.ac.bd) (CGPA 3.85 / 4.00, final year 3.98 / 4.00, ranked 25 of 189, awarded with Honours). I hold two peer-reviewed papers as a co-author ([MDPI Micromachines 2023](https://doi.org/10.3390/mi14071385), [IEEE ICCIT 2024](https://doi.org/10.1109/ICCIT64611.2024.11022430)) and three further manuscripts in flight — one first-author submitted on the BLDC synchronisation work above, one first-author in preparation on the AGV fleet, and one co-author submitted on dual-network feedback communication for a tele-operated multi-node vehicle. I am also a co-inventor on a U.S. provisional patent application, filed September 2026. See the [publications]({{ '/publications/' | relative_url }}) page for author position and status on each.
 
-**I am seeking a PhD position starting Spring or Fall 2027** in robotics, with strongest fit at groups whose work spans multi-robot coordination, mobile manipulation, or field robotics — and whose graduate students both ship hardware and prove things about it. If your lab works on any of these, I would welcome the chance to discuss fit.
+**I am seeking a PhD position starting Fall 2027** in robotics, with strongest fit at groups whose work spans multi-robot coordination, mobile manipulation, or field robotics — and whose graduate students both ship hardware and prove things about it. If your lab works on any of these, I would welcome the chance to discuss fit.
 
 ---
 
@@ -61,5 +61,6 @@ I earned my **B.Sc. in Electrical and Electronic Engineering** from [BUET](https
 ### Selected Field Deployments
 
 - **3-robot AGV fleet** — live production at The Urmi Group RMG facility, 2025–present
-- **Jontro Soinik v1 EOD ROV** — UN Peacekeeping Mission, Mali (2024)
-- **Jontro Soinik v2 EOD ROV** — set for UN Peacekeeping deployment, Republic of Congo (2025)
+- **BSJX1.0 EOD ROV** — UN Peacekeeping, Mali (2023); post-deployment comms and electrical fixes
+- **Jontro Soinik v1 EOD ROV** — handed over by the Bangladesh Army to the Peruvian Armed Forces (2024)
+- **Jontro Soinik v2 EOD ROV** — UN Peacekeeping, DR Congo (2025)
