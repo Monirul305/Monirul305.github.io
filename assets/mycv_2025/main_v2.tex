@@ -77,11 +77,10 @@
 \begin{center}
     {\Huge \scshape \textbf{Md Monirul Islam}} \\ \vspace{2pt}
     \small
-    \href{tel:8801710096305}{\underline{+8801710096305}}
+    \href{tel:+8801710096305}{\underline{+8801710096305}}
     ~ \href{mailto:monirulislam.acad@gmail.com}{\underline{monirulislam.acad@gmail.com}}
     ~ \href{https://Monirul305.github.io}{\underline{Portfolio}}
     ~ \href{https://www.linkedin.com/in/monirul-islam-460001148/}{\underline{LinkedIn}}
-    ~ \href{https://scholar.google.com/citations?user=m-6T5FgAAAAJ&hl=en}{\underline{Google Scholar}}
     ~ \href{https://github.com/Monirul305}{\underline{GitHub}}
 \end{center}
 
@@ -95,7 +94,7 @@
     \resumeSubHeadingListEnd
 
 \section{\textbf{Deployed Systems}}
-• \textbf{3-robot AGV fleet} --- live production at The Urmi Group RMG facility, Dhaka (2025 -- present).~~ • \textbf{EOD tracked ROVs (Jontro Soinik v1 / v2)} --- fielded in UN peacekeeping / humanitarian-demining support (Mali 2024, Congo 2025).
+• \textbf{3-robot AGV fleet} --- live production at The Urmi Group RMG facility, Dhaka (2025 -- present).~~ • \textbf{EOD tracked ROVs} --- BSJX1.0: UN peacekeeping, Mali (2023); Jontro Soinik v1: handed over by the Bangladesh Army to the Peruvian Armed Forces (2024); Jontro Soinik v2: UN peacekeeping, DR Congo (2025).
 
 \vspace{4pt}
 \section{\textbf{Research Interests}}
@@ -106,17 +105,17 @@
 
 \begin{itemize}[leftmargin=*, itemsep=3.5pt, parsep=0pt, topsep=3pt]
 
-    \item \textbf{Distributed multi-AGV path coordination --- deployed in production.} Coordination scheme for a 3-robot fleet with \textbf{months of zero-collision operation} along a 68\,m factory corridor shared with several hundred workers and no physical barrier: each robot plans its own A* path and publishes timestamped grid waypoints that peers treat as spatiotemporal reservations, while a fail-closed coordinator (FleetCore) handles job dispatch, mutual exclusion and deadlock recovery. \vspace{-5pt}
+    \item \textbf{Distributed multi-AGV path coordination --- deployed in production.} A 3-robot fleet with \textbf{months of zero-collision operation} along a 68\,m factory corridor shared with hundreds of workers and no barrier: each robot plans its own A* path and publishes timestamped waypoints that peers treat as spatiotemporal reservations, while a fail-closed coordinator (FleetCore) handles dispatch, mutual exclusion and deadlock recovery. \vspace{-5pt}
 
     \item \textbf{GA-tuned multi-rate cross-coupled BLDC speed synchronization.} Two mismatched BLDC motors, one MCU each; a bilateral cross-coupled term on the inter-motor difference runs at 1\,kHz over 200\,Hz per-motor loops. Twelve gains GA-tuned \emph{on the assembled 120\,kg vehicle}. Against an equally tuned independent-drive baseline: clean-tracking RMSE $-$41\% (3.9$\sigma$), one-sided-load error $-$65\%; a same-plant comparison shows the multi-rate loop, not the coupling law, is the lever. \vspace{-5pt}
 
-    \item \textbf{Latency-compensated 5-state EKF for visual-fiducial localization.} Fuses wheel-encoder odometry with AprilTag fixes; velocity-bias states absorb systematic encoder drift over long corridors, and a rewind-and-replay step applies each camera fix at its true measurement timestamp. \vspace{-5pt}
+    \item \textbf{Latency-compensated 5-state EKF for visual-fiducial localization.} Co-designed with teammates. Fuses wheel-encoder odometry with AprilTag fixes; velocity-bias states absorb systematic encoder drift over long corridors, and a rewind-and-replay step applies each camera fix at its true measurement timestamp. \vspace{-5pt}
 
     \item \textbf{Closed-form analytical IK for a tracked mobile manipulator.} From-scratch analytical solver replacing MoveIt's KDL with deterministic, branch-stable solutions; smooth turret-scaling preserves continuity through the home-pose singularity and an FK-anchored accumulator suppresses un-commanded cross-axis motion. \vspace{-5pt}
 
     \item \textbf{Dual-network feedback for a tele-operated multi-node vehicle.} One bare-metal STM32 masters an RS-485 bus over eleven nodes while terminating a W5500 TCP/IP uplink. A discrete-event model of the firmware's scheduling identifies the uplink \emph{reply format}, not the bus, as dominating telemetry age; a full-state reply cuts 99th-percentile age from 2.1\,s to 273\,ms. \vspace{-5pt}
 
-    \item \textbf{Battery-sizing optimizer for a high-payload multirotor.} Design and aerodynamic simulation of a heavy-lift multirotor, plus an in-house optimizer that computes feasible battery-pack configurations from payload, flight-time and motor parameters. Published as an interactive client-side tool. \vspace{-5pt}
+    \item \textbf{Battery-sizing optimizer for a high-payload multirotor.} Design and aerodynamic simulation of a heavy-lift multirotor, plus an in-house optimizer that computes feasible battery-pack configurations from payload, flight-time and motor parameters. Published as an interactive client-side tool.
 
 \end{itemize}
 
@@ -124,7 +123,7 @@
 {\small \textit{Peer-reviewed}}
 \begin{itemize}[leftmargin=*, itemsep=3.5pt, parsep=0pt, topsep=3pt]
 
-\item Md Shakil Tanvir, Fiaz Ahmed Tonmoy, \textbf{Md Monirul Islam}, Mainul Islam, Mahamudul Hasan, Raihan Ur Rashid Razeen, ``Optimizing Master-Slave Broadcast Communication in Multi-Node Networks Using RS485 Standard'', 27\textsuperscript{th} International Conference on Computer and Information Technology (ICCIT), IEEE, 2024. doi: \href{https://doi.org/10.1109/ICCIT64611.2024.11022430}{\underline{10.1109/ICCIT64611.2024.11022430}}
+\item Md Shakil Tanvir, Fiaz Ahmed Tonmoy, \textbf{Md Monirul Islam}, Mainul Islam, Mahamudul Hasan, Raihan Ur Rashid Razeen, ``Optimizing Master-Slave Broadcast Communication in Multi-Node Network Using RS485 Standard'', 27\textsuperscript{th} International Conference on Computer and Information Technology (ICCIT), IEEE, 2024. doi: \href{https://doi.org/10.1109/ICCIT64611.2024.11022430}{\underline{10.1109/ICCIT64611.2024.11022430}}
 \vspace{-1pt}
 
 \item H. Khan, \textbf{Md Monirul Islam}, R.I. Roya, S.N. Azad, M. Alam, ``Performance Analysis of an \(\alpha\)-Graphyne Nano-Field Effect Transistor'', \textit{Micromachines}, MDPI, 2023. doi: \href{https://doi.org/10.3390/mi14071385}{\underline{10.3390/mi14071385}} \textit{(first four authors contributed equally)}
@@ -156,9 +155,11 @@
     \resumeSubheading{Research and Development Unit, Cybernetics Hi-Tech Solutions (Pvt) Ltd}{Dhaka, Bangladesh}
     {\textbf{R\&D Engineer and Team Lead} (June 2023 -- present)}{{}}
     \begin{itemize}
-        \item \textbf{CyberFleet (production AGV fleet).} Lead engineer end-to-end. The platform productised the work and is now operating continuously at The Urmi Group RMG facility, Dhaka.
+        \item \textbf{CyberFleet (production AGV fleet).} Architect and team lead: system architecture, FleetCore coordinator and distributed planner; led commissioning. Operating continuously at The Urmi Group RMG facility, Dhaka.
 
-        \item \textbf{Jontro Soinik v1 / v2 EOD ROVs.} Owned the electrical / firmware side across both generations --- schematic design, in-house PCB, power distribution, and on-vehicle firmware. (Deployment context under \textit{Deployed Systems}.)
+        \item \textbf{Jontro Soinik v1 / v2 EOD ROVs.} Owned the electrical / firmware side across both generations --- schematic design, in-house PCB, power distribution, and on-vehicle firmware.
+
+        \item \textbf{BSJX1.0 EOD ROV (UN peacekeeping, Mali 2023).} Post-deployment comms and electrical fixes.
 
         \item \textbf{Jontro Soinik 2.0 (6-DOF mobile manipulator).} Owned the control / software stack for the tracked tele-op platform.
 
@@ -168,6 +169,12 @@
 
         \item \textbf{In-house PCB \& CNC.} Designed all controller / communication boards across the ROV \& AGV platforms in Altium / KiCad and milled them in-house on a 3-axis CNC --- no external fab. Also: hybrid VTOL quad-plane prototype; real-time pet-food sorting line for an industrial-automation client.
 
+    \end{itemize}
+
+    \resumeSubheading{Comal Technologies (U.S. startup, remote)}{Dhaka, Bangladesh}
+    {\textbf{Founding Engineer} (May 2026 -- present)}{{}}
+    \begin{itemize}
+        \item \textbf{BEN smart-home product (pre-launch).} Co-inventor on the provisional patent listed above.
     \end{itemize}
 
     \resumeSubheading{Ulkasemi Pvt. Limited}{Dhaka, Bangladesh}
@@ -184,11 +191,11 @@
 \section{\textbf{Mentoring and Leadership}}
 \begin{itemize}[leftmargin=*, itemsep=3.5pt, parsep=0pt, topsep=3pt]
 
-    \item \textbf{Team lead, CyberFleet.} Led the three-engineer team that designed and built the production AGV fleet (2024 -- present).
+    \item \textbf{Team lead, CyberFleet.} Led the three-engineer team that built the production AGV fleet (2024 -- present).
 
     \item \textbf{Intern supervision.} Supervises R\&D interns at Cybernetics, on open problems rather than closed exercises.
 
-    \item \textbf{Operator training and field hand-over.} Trained receiving Bangladesh Army units on both generations of the Jontro Soinik EOD vehicle.
+    \item \textbf{Operator training and field hand-over.} Trained Bangladesh Army units on both EOD generations.
 
 \end{itemize}
 
@@ -236,20 +243,7 @@
 \item {Dean's List Award, BUET --- every academic year (GPA 3.75+)}
 \vspace{-6pt}
 \item {University Stipend, BUET --- three times (Jan 2018, Jul 2018, Jul 2021)}
-\vspace{-6pt}
 \end{description}
 \vspace{-6pt}
 
-\vspace{2pt}
-\section{\textbf{References}}
-\begin{minipage}[t]{0.49\textwidth}
-Dr. Mahbub Alam, Professor \\
-Dept. of EEE, BUET, Dhaka-1000, Bangladesh \\
-Email: mahbubalam@eee.buet.ac.bd
-\end{minipage}\hfill
-\begin{minipage}[t]{0.49\textwidth}
-Mr. Rashed Mujib Noman, Managing Director \\
-Cybernetics Hi-Tech Solutions (Pvt) Ltd, Dhaka \\
-Email: rashed.noman@cyberneticsbd.com
-\end{minipage}
 \end{document}
