@@ -127,14 +127,17 @@ An onboard **autonomy computer** runs the software.
 The project is at the design stage (2026).
 
 - **Frame:** the second-generation steel frame is designed, and its tube cuts are prepared for laser cutting.
+- **Shell:** the concept is complete after 12 review rounds and is moving into Fusion for CAD and printing.
 - **Setup panel:** the hardware is chosen and the screen is designed.
 - **Autonomy software:** a ROS 2 stack, written and tested in a Gazebo simulation of the robot, its sensors and a driveway, on an earlier version of the robot's body and mechanism. It covers localisation, mapping, finding the cart and the hitching sequence. It has not run on hardware yet.
-- **Next:** moving the software onto the new frame and the onboard computer, the auto-dock and status light, then field testing.
+- **Next:** shell CAD and printed panels, moving the software onto the new frame and the onboard computer, the auto-dock and status light, then field testing.
 
 ### Tools and methods
 
-- **CAD:** Autodesk Fusion for the frame and mechanism; STEP and STL exchange.
+- **CAD:** Autodesk Fusion for the frame and mechanism, and as the shell's hand-off; STEP and STL exchange.
+- **Code-driven design:** Python with signed-distance modelling, meshing, a small custom renderer, and automated geometry checks.
 - **Optimisation:** a brute-force search for the sensor layout (lidar coverage against GNSS sky view).
-- **Fabrication prep:** cut lists for a tube laser.
+- **Fabrication prep:** cut lists for a tube laser; 3D-printed shell panels for the prototype.
 - **Embedded and interface:** a microcontroller setup panel with screen mock-ups.
 - **Robot software:** ROS 2 in Python and C++, developed in a Gazebo simulation; sensor fusion with a Kalman filter; lidar localisation against a prior map; a neural-network cart detector trained on rendered images; everything tested in simulation before hardware.
+- **Look development:** concept images to set the form and colour direction, rebuilt as real geometry.
