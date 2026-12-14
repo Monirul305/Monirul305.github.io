@@ -242,6 +242,11 @@ ninja.data = [{
           description: "Bench-grade variable DC power supply — linear-regulator architecture with adjustable output voltage, current limiting, and short-circuit protection. Built end-to-end including transformer secondary, rectification, filtering, regulation, and enclosure. BUET EEE coursework.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/20_dc_power_supply/";
+            },},{id: "projects-autonomous-bin-robot",
+          title: 'Autonomous Bin Robot',
+          description: "A compact autonomous robot that takes a household&#39;s wheelie bin to the kerb the evening before collection, and brings it back afterwards. Lidar map localisation fused with RTK GNSS; ROS 2 autonomy stack developed in Gazebo simulation. Design-stage project, 2026.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/21_bin_robot/";
             },},{id: "projects-optical-mark-recognition-omr-machine-built-entirely-from-discrete-digital-logic",
           title: 'Optical Mark Recognition (OMR) Machine — Built Entirely from Discrete Digital Logic',
           description: "Built an OMR (Optical Mark Recognition) machine for multiple-choice answer sheets using only discrete digital logic ICs — no microcontroller. Optical sensing, counters, and decoders implement the full mark-detection and tally pipeline. BUET EEE coursework.",
