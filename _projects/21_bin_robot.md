@@ -72,13 +72,13 @@ The robot has to:
 <div class="row mt-3 mb-2 justify-content-center">
   <div class="col-sm-12">
     <div style="background:#ffffff; border-radius:6px; padding:6px;">
-      {% include figure.liquid path="assets/img/projects/bin_robot/system.png" class="img-fluid rounded" alt="Sensing (3D lidar, RTK GNSS, wheel encoders and IMU, front and rear cameras, flap sensor) feeds an onboard NVIDIA Jetson running localisation, perception, mission planning, motion control, safety supervision and setup. It drives the wheels, steering, mast, gripper and legs. A setup panel, phone app, power controller and hardware e-stop sit underneath." %}
+      {% include figure.liquid path="assets/img/projects/bin_robot/system.png" class="img-fluid rounded" alt="Sensing (3D lidar, RTK GNSS, wheel encoders and IMU, front and rear cameras, flap sensor) feeds an onboard autonomy computer running localisation, perception, mission planning, motion control, safety supervision and setup. It drives the wheels, steering, mast, gripper and legs. A setup panel, phone app, power controller and hardware e-stop sit underneath." %}
     </div>
     <p class="text-center mt-1"><small class="text-muted">System overview: what senses, what decides, what moves.</small></p>
   </div>
 </div>
 
-An onboard **NVIDIA Jetson** runs the autonomy software.
+An onboard **autonomy computer** runs the software.
 
 | Sensor | Where | What it is for |
 | --- | --- | --- |
@@ -101,19 +101,10 @@ An onboard **NVIDIA Jetson** runs the autonomy software.
 - **Safety supervisor:** enforces the interlocks and the safe stop.
 - **Setup service:** handles Wi-Fi, phone pairing and the saved spots.
 
-<div class="row mt-3 mb-2 justify-content-center">
-  <div class="col-sm-12">
-    <div style="background:#ffffff; border-radius:6px; padding:6px;">
-      {% include figure.liquid path="assets/img/projects/bin_robot/mission.png" class="img-fluid rounded" alt="Three rows of steps: the evening before collection, after collection, and an exception path of obstacle or fault, slow down or stop, tell the owner, recover." %}
-    </div>
-    <p class="text-center mt-1"><small class="text-muted">Mission flow: out the evening before collection, back after it, and what happens when something goes wrong.</small></p>
-  </div>
-</div>
-
 **People and setup**
 
 - **Phone app:** shows status, trips and schedules.
-- **Setup panel:** an ESP32-S3 board with a 2.8-inch screen and four buttons, under a weather flap on the deck. It handles Wi-Fi, phone pairing by QR code, saving the cart's home spot, choosing the bin, and shutting down. It talks to the Jetson over a single USB cable.
+- **Setup panel:** a small board with a 2.8-inch screen and four buttons, under a weather flap on the deck. It handles Wi-Fi, phone pairing by QR code, saving the cart's home spot, choosing the bin, and shutting down. It talks to the onboard computer over a single USB cable.
 
 <div class="row mt-3 mb-2 justify-content-center">
   <div class="col-sm-5">
@@ -131,86 +122,19 @@ An onboard **NVIDIA Jetson** runs the autonomy software.
 - **Safe stop:** the robot slows down or stops for obstacles.
 - **Planned:** an auto-dock with charging contacts, and a status light.
 
-### Designing the shell
-
-**The brief.** A premium, car-like body for a machine that lives outdoors. The shell must:
-
-- cover every steel tube and plate;
-- clear the frame, the wheels at full steering lock, the legs, the mast and the sensors in every pose;
-- keep the lidar's view, the antenna's sky and the lidar's heatsink plate open;
-- shed water;
-- stay clear of the ground on kerbs and slopes.
-
-The panels are 3D-printed for the prototype. They mount on threaded inserts in the frame's bottom tubes, the only change made to the frame for the shell.
-
-<div class="row mt-3 mb-2 justify-content-center">
-  <div class="col-sm-12">
-    <div style="background:#ffffff; border-radius:6px; padding:6px;">
-      {% include figure.liquid path="assets/img/projects/bin_robot/design_loop.png" class="img-fluid rounded" alt="Inputs (frame CAD, look references, requirements) feed a loop of parametric model, mesh and render, automated checks and review, with a hand-off to CAD as the output." %}
-    </div>
-    <p class="text-center mt-1"><small class="text-muted">How the shell was designed: a code-driven loop over twelve rounds.</small></p>
-  </div>
-</div>
-
-- **A parametric model in code.** The shell is a set of signed-distance functions in Python, so the whole body can be regenerated from a handful of parameters.
-- **Checked against the real frame every round.** The frame's CAD becomes a keep-out envelope. About 50 automated rules test each version: clearances to the steel and moving parts, sensor sightlines, ground clearance, no visible steel, the mast and lid swing, the cart in the carry pose, and drainage (no ponding, every surface falls to a drain).
-- **Reviewed visually.** Each round produced studio renders and a review page and PDF, and the feedback set the next round.
-- **Twelve rounds** took the shell from a first form to a concept ready for CAD. It went to Fusion as section curves and meshes.
-
-<div class="row mt-3 mb-2 justify-content-center">
-  <div class="col-sm-12">
-    {% include figure.liquid path="assets/img/projects/bin_robot/evolution.jpg" class="img-fluid rounded z-depth-1" alt="Six renders of the shell from rounds 1, 3, 5, 7, 9 and 12, each captioned with what changed." %}
-    <p class="text-center mt-1"><small class="text-muted">Twelve review rounds, six steps: from the first 3D shell to a CAD-ready concept.</small></p>
-  </div>
-</div>
-
-**Design details**
-
-- **Two-tone body.** A pearl upper shell sits over a dark plinth that hides all the steel and takes the scuffs, with a thin copper accent line.
-- **The folded legs as the character line.** Each leg folds flat into the side and draws the body's main diagonal line.
-- **A mast bay that seals itself off.** The mast's lid rides on the mast and swings up with it. Underneath, a tight liner separates the electronics from the open bay, with drains, cable grommets and a sump to carry rain away from the electronics.
-- **The lid and the cart.** When the robot carries the cart, the cart's back rests on the cradle pad. The lid's centre sits in a shallow channel so it clears the cart.
-- **The front deck.** The setup panel sits under a flap on one side of the deck, and the e-stop mirrors it on the other.
-- **The rear.** The tail holds the rear camera, red light bars and the cradle window.
-
-<div class="row mt-3 mb-2 justify-content-center">
-  <div class="col-sm-10">
-    {% include figure.liquid path="assets/img/projects/bin_robot/mast_bay.jpg" class="img-fluid rounded z-depth-1" alt="The robot with its mast raised and the mast bay open, showing the dark liner inside." %}
-    <p class="text-center mt-1"><small class="text-muted">The mast raised: a liner keeps the open bay apart from the electronics.</small></p>
-  </div>
-</div>
-
-<div class="row project-photo-row mt-3 mb-2">
-  <div class="col-sm-4">
-    {% include figure.liquid path="assets/img/projects/bin_robot/side.jpg" class="img-fluid rounded z-depth-1" alt="Side view of the robot, the folded straddle leg drawing a diagonal line along the body." %}
-    <p class="text-center mt-1"><small class="text-muted">Side view.</small></p>
-  </div>
-  <div class="col-sm-4">
-    {% include figure.liquid path="assets/img/projects/bin_robot/rear34.jpg" class="img-fluid rounded z-depth-1" alt="Rear three-quarter view of the robot showing its dark tail, red light bars and the cradle window." %}
-    <p class="text-center mt-1"><small class="text-muted">Rear three-quarter view: tail, light bars and the cradle window.</small></p>
-  </div>
-  <div class="col-sm-4">
-    {% include figure.liquid path="assets/img/projects/bin_robot/top.jpg" class="img-fluid rounded z-depth-1" alt="Top view of the robot showing the sensor pod at the front, the e-stop, and the mast bay lid." %}
-    <p class="text-center mt-1"><small class="text-muted">Top view.</small></p>
-  </div>
-</div>
-
 ### Status
 
 The project is at the design stage (2026).
 
 - **Frame:** the second-generation steel frame is designed, and its tube cuts are prepared for laser cutting.
-- **Shell:** the concept is complete after 12 review rounds and is moving into Fusion for CAD and printing.
 - **Setup panel:** the hardware is chosen and the screen is designed.
 - **Autonomy software:** a ROS 2 stack, written and tested in a Gazebo simulation of the robot, its sensors and a driveway, on an earlier version of the robot's body and mechanism. It covers localisation, mapping, finding the cart and the hitching sequence. It has not run on hardware yet.
-- **Next:** shell CAD and printed panels, moving the software onto the new frame and the onboard Jetson, the auto-dock and status light, then field testing.
+- **Next:** moving the software onto the new frame and the onboard computer, the auto-dock and status light, then field testing.
 
 ### Tools and methods
 
-- **CAD:** Autodesk Fusion for the frame and mechanism, and as the shell's hand-off; STEP and STL exchange.
-- **Code-driven design:** Python with signed-distance modelling, meshing, a small custom renderer, and automated geometry checks.
+- **CAD:** Autodesk Fusion for the frame and mechanism; STEP and STL exchange.
 - **Optimisation:** a brute-force search for the sensor layout (lidar coverage against GNSS sky view).
-- **Fabrication prep:** cut lists for a tube laser; 3D-printed shell panels for the prototype.
-- **Embedded and interface:** an ESP32-S3 setup panel with screen mock-ups.
+- **Fabrication prep:** cut lists for a tube laser.
+- **Embedded and interface:** a microcontroller setup panel with screen mock-ups.
 - **Robot software:** ROS 2 in Python and C++, developed in a Gazebo simulation; sensor fusion with a Kalman filter; lidar localisation against a prior map; a neural-network cart detector trained on rendered images; everything tested in simulation before hardware.
-- **Look development:** concept images to set the form and colour direction, rebuilt as real geometry.
