@@ -49,7 +49,8 @@
       "location": "Dhaka, Bangladesh",
       "summary": "",
       "highlights": [
-        "**BEN smart-home product** (pre-launch). Co-inventor on the U.S. provisional patent application listed below."
+        "**BEN smart-home product** (pre-launch). Co-inventor on the U.S. provisional patent application listed below.",
+        "**[Autonomous Bin Robot](/projects/21_bin_robot/)** (design stage). A robot that tows a household wheeled cart to the kerb and back: steel frame, sensor-placement optimisation, and a ROS 2 autonomy stack (lidar map localisation fused with RTK GNSS, odometry and IMU) developed in Gazebo simulation."
       ]
     },
     {
