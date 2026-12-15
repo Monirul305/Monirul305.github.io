@@ -242,7 +242,7 @@
     },
     {
       "name": "CAD & Manufacturing",
-      "keywords": ["SolidWorks", "Marlin 2.0", "CoreXY kinematics", "BigTreeTech / TMC2209", "BLTouch", "Ultimaker Cura"]
+      "keywords": ["SolidWorks", "Fusion 360", "Marlin 2.0", "CoreXY kinematics", "BigTreeTech / TMC2209", "BLTouch", "Ultimaker Cura"]
     },
     {
       "name": "Documentation",
