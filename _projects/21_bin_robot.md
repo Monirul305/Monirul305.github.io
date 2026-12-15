@@ -4,15 +4,15 @@ title: Autonomous Bin Robot
 description: >
   A compact, fully autonomous robot that takes a household's wheelie bin to the kerb
   the evening before collection, and brings it back afterwards. Lidar map
-  localisation fused with RTK GNSS; ROS 2 autonomy stack developed in Gazebo
-  simulation. Design-stage project, 2026.
+  localisation fused with RTK GNSS; ROS 2 autonomy stack being developed in Gazebo
+  simulation. Design complete; manufacturing in progress (2026).
 img: assets/img/projects/bin_robot/hero.jpg
 importance: 2.5
 category: professional
 ---
 
 {% include figure.liquid path=page.img class="project-hero-img rounded z-depth-1" alt="A compact white robot with a dark lower body, a lidar and antenna on top, and a steered front wheel." %}
-<p class="text-center mt-1"><small class="text-muted">Concept renders of a design-stage project.</small></p>
+<p class="text-center mt-1"><small class="text-muted">Renders of the completed design; manufacturing is in progress.</small></p>
 
 **A compact autonomous robot that takes a household's wheelie bin to the kerb the evening before collection, and brings it back afterwards.**
 
@@ -124,13 +124,13 @@ An onboard **autonomy computer** runs the software.
 
 ### Status
 
-The project is at the design stage (2026).
+The design is complete and manufacturing is in progress (2026). The software stack is being developed in a Gazebo simulation.
 
-- **Frame:** the second-generation steel frame is designed, and its tube cuts are prepared for laser cutting.
-- **Shell:** the concept is complete after 12 review rounds and is moving into Fusion for CAD and printing.
+- **Frame:** the second-generation steel frame design is complete, and the frame is being manufactured.
+- **Shell:** the design is complete after 12 review rounds.
 - **Setup panel:** the hardware is chosen and the screen is designed.
-- **Autonomy software:** a ROS 2 stack, written and tested in a Gazebo simulation of the robot, its sensors and a driveway, on an earlier version of the robot's body and mechanism. It covers localisation, mapping, finding the cart and the hitching sequence. It has not run on hardware yet.
-- **Next:** shell CAD and printed panels, moving the software onto the new frame and the onboard computer, the auto-dock and status light, then field testing.
+- **Autonomy software:** a ROS 2 stack being developed and tested in a Gazebo simulation of the robot, its sensors and a driveway. It covers localisation, mapping, finding the cart and the hitching sequence. It has not run on hardware yet.
+- **Next:** finishing manufacturing and assembly, moving the software onto the robot's onboard computer, the auto-dock and status light, then field testing.
 
 ### Tools and methods
 

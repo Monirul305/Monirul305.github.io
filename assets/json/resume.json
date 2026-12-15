@@ -49,7 +49,7 @@
       "summary": "",
       "highlights": [
         "**BEN smart-home product** (pre-launch). Co-inventor on the U.S. provisional patent application listed below.",
-        "**[Autonomous Bin Robot](/projects/21_bin_robot/)** (design stage). A fully autonomous robot that tows a household wheeled cart to the curb and back: steel frame, optimized sensor placement, and a ROS 2 autonomy stack (lidar map localization fused with RTK GNSS, odometry and IMU). Building its Gazebo simulation."
+        "**[Autonomous Bin Robot](/projects/21_bin_robot/)** (design complete; manufacturing in progress). A fully autonomous robot that tows a household wheeled cart to the curb and back: steel frame, optimized sensor placement, and a ROS 2 autonomy stack (lidar map localization fused with RTK GNSS, odometry and IMU) being developed in Gazebo simulation. Building the Gazebo simulation."
       ]
     },
     {
