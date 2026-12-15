@@ -2,7 +2,7 @@
 layout: page
 title: Autonomous Bin Robot
 description: >
-  A compact autonomous robot that takes a household's wheelie bin to the kerb
+  A compact, fully autonomous robot that takes a household's wheelie bin to the kerb
   the evening before collection, and brings it back afterwards. Lidar map
   localisation fused with RTK GNSS; ROS 2 autonomy stack developed in Gazebo
   simulation. Design-stage project, 2026.

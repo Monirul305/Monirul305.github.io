@@ -29,7 +29,7 @@ category: professional
 
 Six commanded joints ride **seven drives**: the shoulder and elbow are not independently driven but share a differential pair, so every shoulder or elbow command reaches the hardware as a combination on both motors and every measurement comes back through the exact inverse. A sign error in either direction shows up as the shoulder and elbow fighting each other, so both halves of the mix live within forty lines of the same file. All arm drives are 16-bit encoders on 101:1 gearing — 6 619 136 counts per output revolution.
 
-> **Deployment status.** Two complete units are assembled and in bench / integration testing — joint-offset calibration, subsystem bring-up, and system-level validation. Once field-tested, the platform is set for deployment in UN peacekeeping missions, joining the [Jontro Soinik v1 / v2 EOD ROV family]({{ '/projects/03_soinik_rov/' | relative_url }}) already in UN service.
+> **Status.** Both units are complete. The platform is intended for UN peacekeeping deployment, following the [Jontro Soinik v1 / v2 EOD ROV family]({{ '/projects/03_soinik_rov/' | relative_url }}) (v1 handed over to the Peruvian Armed Forces; v2 in UN service in DR Congo).
 
 | Group | Joints | Control Mode |
 |---|---|---|

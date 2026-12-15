@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Indigenous EOD ROV Family — UN Peacekeeping Deployment (Mali, Congo)
+title: Indigenous EOD ROV Family — Peru Handover and UN Peacekeeping (DR Congo)
 description: >
   Jontro Soinik v1 and v2 — Bangladesh's 2nd and 3rd generation EOD ROVs.
   Army-tested, UN-deployed. Star → custom-bus communication evolution,
@@ -16,9 +16,9 @@ related_publications: true
 <div class="row">
   <div class="col-sm-12">
     <div class="alert alert-warning" role="alert">
-      <strong>UN Deployment</strong> — Jontro Soinik v1 is fielded under the
-      <strong>UN Peacekeeping Mission in the Republic of Mali</strong> (2024);
-      Jontro Soinik v2 is set for the <strong>Republic of Congo</strong> in 2025.
+      <strong>Deployments</strong> — Jontro Soinik v1 was handed over by the Bangladesh Army
+      to the <strong>Peruvian Armed Forces</strong> (2024); Jontro Soinik v2 is deployed with
+      <strong>UN peacekeeping in DR Congo</strong> (2025).
     </div>
   </div>
 </div>

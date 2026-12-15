@@ -32,7 +32,7 @@ Large garment factories rely on manual labour for internal carton transport — 
 
 ### My Role
 
-**Lead Engineer — end-to-end.** I owned system architecture, hardware selection and integration, all software development (fleet coordinator + per-robot navigation stack), field commissioning, production handover, and ongoing support. Team members: Mainul Islam, Emon Hasan Saumik.
+**Lead Engineer — end-to-end.** I owned the system architecture, hardware selection and integration, the FleetCore coordinator and the distributed path planner, field commissioning, production handover, and ongoing support. Team members Mainul Islam and Emon Hasan Saumik built the motor-control library and the LiDAR safety system; localization, including the EKF, was joint work.
 
 ---
 
@@ -166,7 +166,7 @@ Centralising all path requests would create a bottleneck. Instead: each robot in
 Standard pub-sub messaging can drop commands under load. For job dispatch — where a missed message leaves a robot idle indefinitely — I implemented a delivery mechanism that confirms receipt through observable state transitions, without dedicated ACK messages.
 
 **Human-safe operation on a live factory floor**
-Continuous operation alongside hundreds of workers with no physical barriers. Designed the 3-layer safety architecture covering all foreseeable failure scenarios. System demonstrated continued navigation **during a full facility power outage** (low-light navigation captured on video).
+Continuous operation alongside hundreds of workers with no physical barriers. Safety is layered as in the table above, with the LiDAR stop zone built by teammates. The system kept navigating **during a full facility power outage**.
 
 **Fleet-wide time consistency**
 Distributed path planning requires all robots to share a consistent view of time. Integrated NTP monitoring with automatic resync and a hard gate preventing robot operation until clock sync is confirmed across the fleet.

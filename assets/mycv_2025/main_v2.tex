@@ -1,251 +1,164 @@
-\documentclass[a4paper,20pt]{article}
+\documentclass[a4paper,10pt]{article}
 
+\usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
-\usepackage{latexsym}
-\usepackage[empty]{fullpage}
+\usepackage{lmodern}
+\usepackage[a4paper,hmargin=0.5in,top=0.55in,bottom=0.45in]{geometry}
 \usepackage{titlesec}
-\usepackage{marvosym}
-\usepackage[usenames,dvipsnames]{color}
-\usepackage{verbatim}
+\usepackage[dvipsnames]{xcolor}
 \usepackage{enumitem}
-\usepackage[hidelinks]{hyperref}
-\usepackage{fancyhdr}
-\usepackage{textgreek}
-\usepackage{tasks}
-\usepackage{multicol}
+\usepackage{textcomp}
+\usepackage{needspace}
+\usepackage[colorlinks=true,urlcolor=NavyBlue,linkcolor=black]{hyperref}
+\hypersetup{pdftitle={Md Monirul Islam -- CV},pdfauthor={Md Monirul Islam}}
 
-\pagestyle{fancy}
-\fancyhf{} % clear all header and footer fields
-\fancyfoot{}
-\renewcommand{\headrulewidth}{0pt}
-\renewcommand{\footrulewidth}{0pt}
-
-% Adjust margins
-\addtolength{\oddsidemargin}{-0.530in}
-\addtolength{\evensidemargin}{-0.375in}
-\addtolength{\textwidth}{1in}
-\addtolength{\topmargin}{-.45in}
-\addtolength{\textheight}{1in}
-
-\urlstyle{rm}
-
+\pagestyle{empty}
+\urlstyle{same}
 \raggedbottom
 \raggedright
-\setlength{\tabcolsep}{0in}
+\setlength{\tabcolsep}{0pt}
 
-% Sections formatting
-\titleformat{\section}{
-  \vspace{-10pt}\scshape\raggedright\large
-}{}{0em}{}[\color{black}\titlerule \vspace{-6pt}]
+% Section headings
+\titleformat{\section}{\large\bfseries\raggedright}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{7pt}{4pt}
 
-%-------------------------
-% Custom commands
-\newcommand{\resumeItem}[2]{
-  \item\small{
-    \textbf{#1}{: #2 \vspace{-2pt}}
-  }
-}
+% One spacing rule for every list
+\setlist[itemize]{leftmargin=1.1em,topsep=1pt,itemsep=1.5pt,parsep=0pt,partopsep=0pt}
 
-\newcommand{\resumeItemWithoutTitle}[1]{
-  \item\small{
-    {\vspace{-2pt}}
-  }
-}
-
-\newcommand{\resumeSubheading}[4]{
-  \vspace{-1pt}\item
-    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
-      \textbf{#1} & #2 \\
-      \textit{#3} & \textit{#4} \\
-    \end{tabular*}\vspace{-5pt}
-}
-
-
-\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-3pt}}
-
-\renewcommand{\labelitemii}{$\circ$}
-
-\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*]}
-\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
-\newcommand{\resumeItemListStart}{\begin{itemize}}
-\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+% Two-row heading: name / location, then role / dates
+\newcommand{\entry}[4]{%
+  \par\noindent
+  \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & #2 \\
+    \textit{#3} & \textit{#4} \\
+  \end{tabular*}\par}
 
 %-----------------------------
 %%%%%%  CV STARTS HERE  %%%%%%
 
 \begin{document}
+
 \begin{center}
-    {\Huge \scshape \textbf{Md Monirul Islam}} \\ \vspace{2pt}
-    \small
-    \href{tel:+8801710096305}{\underline{+8801710096305}}
-    ~ \href{mailto:monirulislam.acad@gmail.com}{\underline{monirulislam.acad@gmail.com}}
-    ~ \href{https://Monirul305.github.io}{\underline{Portfolio}}
-    ~ \href{https://www.linkedin.com/in/monirul-islam-460001148/}{\underline{LinkedIn}}
-    ~ \href{https://github.com/Monirul305}{\underline{GitHub}}
+  {\Huge\bfseries Md Monirul Islam}\\[4pt]
+  \small
+  Dhaka, Bangladesh \,$\cdot$\,
+  \href{tel:+8801710096305}{+8801710096305} \,$\cdot$\,
+  \href{mailto:monirulislam.acad@gmail.com}{monirulislam.acad@gmail.com}\\[1pt]
+  \href{https://monirul305.github.io}{monirul305.github.io} \,$\cdot$\,
+  \href{https://github.com/Monirul305}{github.com/Monirul305} \,$\cdot$\,
+  \href{https://www.linkedin.com/in/monirul-islam-460001148/}{linkedin.com/in/monirul-islam-460001148}
 \end{center}
+\vspace{-6pt}
 
 %-----------EDUCATION-----------------
-\section{\textbf{Education}}
-  \resumeSubHeadingListStart
-    \resumeSubheading
-      {Bangladesh University of Engineering and Technology (BUET)}{Dhaka, Bangladesh}
-      {B.Sc. in Electrical and Electronic Engineering}{March 2018 -- May 2023}{{}}\\ \vspace{4pt} {CGPA: 3.85/4.00 \textbf{(3.98/4.00 in the final year)}, ranked \textbf{25 of 189}, awarded with Honours \\ \vspace{3pt} \textbf{B.Sc. Thesis:} \(\alpha\)-Graphyne ballistic nanoribbon FET --- quantum-transport modeling (advisor: Dr. Mahbub Alam)}
-      {}
-    \resumeSubHeadingListEnd
-
-\section{\textbf{Deployed Systems}}
-• \textbf{3-robot AGV fleet} --- live production at The Urmi Group RMG facility, Dhaka (2025 -- present).~~ • \textbf{EOD tracked ROVs} --- BSJX1.0: UN peacekeeping, Mali (2023); Jontro Soinik v1: handed over by the Bangladesh Army to the Peruvian Armed Forces (2024); Jontro Soinik v2: UN peacekeeping, DR Congo (2025).
-
-\vspace{4pt}
-\section{\textbf{Research Interests}}
-• Multi-Robot Coordination \& Motion Planning~ • Path Planning under Uncertainty~ • State Estimation \& Sensor Fusion~ • Real-Time Embedded Control~ • Field Deployment of Autonomous Systems in Human-Shared Spaces
-
+\section{Education}
+\entry{Bangladesh University of Engineering and Technology (BUET)}{Dhaka, Bangladesh}
+      {B.Sc. in Electrical and Electronic Engineering}{Mar 2018 -- May 2023}
 \vspace{2pt}
-\section{\textbf{Research Experience}}
+CGPA 3.85/4.00 (\textbf{3.98/4.00 in the final year}); ranked \textbf{25 of 189}; graduated with Honors.\\
+\textbf{Thesis:} \(\alpha\)-Graphyne ballistic nanoribbon FET: quantum-transport modeling (advisor: Dr.\ Mahbub Alam).\\
+\textbf{Coursework:} Linear Algebra; Differential Equations; Probability \& Statistics; Control Systems; Embedded Systems.
 
-\begin{itemize}[leftmargin=*, itemsep=3.5pt, parsep=0pt, topsep=3pt]
+%-----------RESEARCH FOCUS-----------------
+\section{Research Focus}
+\textbf{Multi-robot coordination} \,$\cdot$\, \textbf{mobile manipulation} \,$\cdot$\, \textbf{field robotics}, with safety that is \emph{characterized}, not only observed (stated assumptions, bounded conflicts, defined failure behavior), down to the embedded loop.
 
-    \item \textbf{Distributed multi-AGV path coordination --- deployed in production.} A 3-robot fleet with \textbf{months of zero-collision operation} along a 68\,m factory corridor shared with hundreds of workers and no barrier: each robot plans its own A* path and publishes timestamped waypoints that peers treat as spatiotemporal reservations, while a fail-closed coordinator (FleetCore) handles dispatch, mutual exclusion and deadlock recovery. \vspace{-5pt}
+%-----------DEPLOYED SYSTEMS-----------------
+\section{Deployed Systems}
+\begin{itemize}
+  \item \textbf{3-robot AGV fleet:} in production at The Urmi Group garment factory, Dhaka (2025 -- present).
+  \item \textbf{Tracked bomb-disposal (EOD) ROVs:} BSJX1.0, UN peacekeeping, Mali (2023); Jontro Soinik v1, handed over by the Bangladesh Army to Peru's armed forces (2024); v2, UN peacekeeping, DR Congo (2025).
+\end{itemize}
 
-    \item \textbf{GA-tuned multi-rate cross-coupled BLDC speed synchronization.} Two mismatched BLDC motors, one MCU each; a bilateral cross-coupled term on the inter-motor difference runs at 1\,kHz over 200\,Hz per-motor loops. Twelve gains GA-tuned \emph{on the assembled 120\,kg vehicle}. Against an equally tuned independent-drive baseline: clean-tracking RMSE $-$41\% (3.9$\sigma$), one-sided-load error $-$65\%; a same-plant comparison shows the multi-rate loop, not the coupling law, is the lever. \vspace{-5pt}
+%-----------RESEARCH EXPERIENCE-----------------
+\section{Research Experience}
+\begin{itemize}[itemsep=3pt]
 
-    \item \textbf{Latency-compensated 5-state EKF for visual-fiducial localization.} Co-designed with teammates. Fuses wheel-encoder odometry with AprilTag fixes; velocity-bias states absorb systematic encoder drift over long corridors, and a rewind-and-replay step applies each camera fix at its true measurement timestamp. \vspace{-5pt}
+  \item \textbf{Decentralized multi-robot path coordination, in production} \emph{(lead engineer, team of 3; 2024 -- present).}
+  Three AGVs share an unfenced 68\,m garment-factory corridor with hundreds of workers, with \textbf{months of zero-collision operation}. Designed the architecture, the FleetCore coordinator and the per-robot A* planner: each robot publishes its timed path as reservations that peers check for vertex, swap and target conflicts, and a move that cannot be confirmed conflict-free waits. FleetCore handles dispatch, mutual exclusion and deadlock recovery.
 
-    \item \textbf{Closed-form analytical IK for a tracked mobile manipulator.} From-scratch analytical solver replacing MoveIt's KDL with deterministic, branch-stable solutions; smooth turret-scaling preserves continuity through the home-pose singularity and an FK-anchored accumulator suppresses un-commanded cross-axis motion. \vspace{-5pt}
+  \item \textbf{Coupling law or loop rate? Dual-BLDC track synchronization} \emph{(first author, submitted).}
+  Two mismatched BLDC motors on a 120\,kg tracked vehicle, one MCU each: a 1\,kHz cross-coupled loop on their speed difference runs over 200\,Hz per-motor loops, with all 12 gains tuned by a genetic algorithm on the assembled vehicle. Against an equally tuned independent-drive baseline, out of training over three GA seeds: \textbf{41\% lower clean-tracking RMSE}, and 65\% lower one-sided-load error (a consistent trend, not statistically separated). A same-plant comparison with single-rate coupling and ADRC shows the multi-rate loop, not the coupling law, is what matters.
 
-    \item \textbf{Dual-network feedback for a tele-operated multi-node vehicle.} One bare-metal STM32 masters an RS-485 bus over eleven nodes while terminating a W5500 TCP/IP uplink. A discrete-event model of the firmware's scheduling identifies the uplink \emph{reply format}, not the bus, as dominating telemetry age; a full-state reply cuts 99th-percentile age from 2.1\,s to 273\,ms. \vspace{-5pt}
+  \item \textbf{Latency-compensated EKF for marker-based localization} \emph{(co-designed with teammates).}
+  A 5-state filter fuses wheel odometry with ceiling AprilTag fixes; velocity-bias states absorb encoder drift along the corridor, and a rewind-and-replay step applies each camera fix at its true capture time.
 
-    \item \textbf{Battery-sizing optimizer for a high-payload multirotor.} Design and aerodynamic simulation of a heavy-lift multirotor, plus an in-house optimizer that computes feasible battery-pack configurations from payload, flight-time and motor parameters. Published as an interactive client-side tool.
+  \item \textbf{Jontro Soinik 2.0: control stack for a 6-DOF tracked mobile manipulator} \emph{(control/software and electrical-integration lead; complete).}
+  RC-teleoperated, with onboard autonomy aids. A from-scratch closed-form IK replaces MoveIt's numerical KDL solver: deterministic, branch-stable and continuous through the home-pose singularity; MoveIt~2 plans special poses, and every solve is collision-checked. Goals are anchored to forward kinematics so untracked error does not carry forward near the singularity. A hardware debugging campaign (CAN timing and drive telemetry) cut uncommanded cross-axis drift from 223\,mm to 0 and ruled out two initial hypotheses.
+
+  \item \textbf{Dual-network feedback for a teleoperated multi-node vehicle} \emph{(second author, submitted).}
+  One bare-metal STM32 masters an 11-node RS-485 bus while terminating a W5500 TCP/IP uplink. The study traced telemetry age to the uplink reply format, not the bus; a full-state reply cuts 99th-percentile age from 2.1\,s to 273\,ms.
 
 \end{itemize}
 
-\section{\textbf{Publications}}
-{\small \textit{Peer-reviewed}}
-\begin{itemize}[leftmargin=*, itemsep=3.5pt, parsep=0pt, topsep=3pt]
-
-\item Md Shakil Tanvir, Fiaz Ahmed Tonmoy, \textbf{Md Monirul Islam}, Mainul Islam, Mahamudul Hasan, Raihan Ur Rashid Razeen, ``Optimizing Master-Slave Broadcast Communication in Multi-Node Network Using RS485 Standard'', 27\textsuperscript{th} International Conference on Computer and Information Technology (ICCIT), IEEE, 2024. doi: \href{https://doi.org/10.1109/ICCIT64611.2024.11022430}{\underline{10.1109/ICCIT64611.2024.11022430}}
-\vspace{-1pt}
-
-\item H. Khan, \textbf{Md Monirul Islam}, R.I. Roya, S.N. Azad, M. Alam, ``Performance Analysis of an \(\alpha\)-Graphyne Nano-Field Effect Transistor'', \textit{Micromachines}, MDPI, 2023. doi: \href{https://doi.org/10.3390/mi14071385}{\underline{10.3390/mi14071385}} \textit{(first four authors contributed equally)}
-
+%-----------PUBLICATIONS-----------------
+\section{Publications and Patent Applications}
+{\small\textit{Robotics manuscripts} \quad ($^{*}$corresponding author)}
+\begin{itemize}
+  \item \textbf{M. M. Islam}$^{*}$, M. Islam, M. S. Tanvir, ``Speed Synchronization of a Dual-BLDC Tracked Differential-Drive Vehicle Using a GA-Tuned Multi-Rate Cross-Coupled Controller,'' \textit{submitted}, 2026.
+  \item M. S. Tanvir, \textbf{M. M. Islam}, M. Islam, ``A Dual-Network Feedback Communication System for Multi-Node Unmanned Robotic Control,'' \textit{submitted}, 2026.
+  \item \textbf{M. M. Islam}$^{*}$, M. Islam, E. H. Saumik, ``Peer-Aware Distributed Path Planning for a Production-Deployed Multi-AGV Fleet in a Human-Occupied Garment Factory,'' \textit{in preparation}, 2026.
 \end{itemize}
-\vspace{-2pt}
-{\small \textit{Manuscripts submitted / in preparation}}
-\begin{itemize}[leftmargin=*, itemsep=3.5pt, parsep=0pt, topsep=3pt]
-
-\item \textbf{Md Monirul Islam}, Mainul Islam, Md Shakil Tanvir, ``Speed Synchronization of a Dual-BLDC Tracked Differential-Drive Vehicle Using a GA-Tuned Multi-Rate Cross-Coupled Controller'', \underline{Submitted}, 2026 (first / corresponding author).
-\vspace{-1pt}
-
-\item Md Shakil Tanvir, \textbf{Md Monirul Islam}, Mainul Islam, ``A Dual-Network Feedback Communication System for Multi-Node Unmanned Robotic Control'', \underline{Submitted}, 2026 (co-author).
-\vspace{-1pt}
-
-\item \textbf{Md Monirul Islam}, Mainul Islam, Emon Hasan Saumik, ``Peer-Aware Distributed Path Planning for a Production-Deployed Multi-AGV Fleet in a Human-Occupied Garment Factory'', \underline{In Preparation}, 2026 (first / corresponding author).
-
+{\small\textit{Peer-reviewed (earlier work)}}
+\begin{itemize}
+  \item M. S. Tanvir, F. A. Tonmoy, \textbf{M. M. Islam}, M. Islam, M. Hasan, R. U. R. Razeen, ``Optimizing Master-Slave Broadcast Communication in Multi-Node Network Using RS485 Standard,'' 27th Int.\ Conf.\ on Computer and Information Technology (ICCIT), IEEE, 2024. doi:~\href{https://doi.org/10.1109/ICCIT64611.2024.11022430}{10.1109/ICCIT64611.2024.11022430}
+  \item H. Khan, \textbf{M. M. Islam}, R. I. Roya, S. N. Azad, M. Alam, ``Performance Analysis of an \(\alpha\)-Graphyne Nano-Field Effect Transistor,'' \textit{Micromachines}, MDPI, 2023. doi:~\href{https://doi.org/10.3390/mi14071385}{10.3390/mi14071385} (first four authors contributed equally)
+\end{itemize}
+\needspace{3\baselineskip}
+{\small\textit{Patent application}}
+\begin{itemize}
+  \item O. B. Smith IV, \textbf{M. M. Islam}, T. Al Mamun, ``System and Method for Monitoring Waste Container Location and Status,'' U.S. provisional patent application No.~64/151,180, filed Sep 2026.
 \end{itemize}
 
-\section{\textbf{Patents}}
-\vspace{-2pt}
-\begin{itemize}[leftmargin=*,topsep=0pt,itemsep=0pt,parsep=0pt]
-\item Oscar Burl Smith IV, \textbf{Md Monirul Islam}, Tajwar Al Mamun, ``System and Method for Monitoring Waste Container Location and Status'', U.S. provisional patent application No.~64/151,180, filed 9 September 2026.
+%-----------EXPERIENCE-----------------
+\section{Professional Experience}
+\entry{Cybernetics Hi-Tech Solutions, R\&D Unit}{Dhaka, Bangladesh}
+      {R\&D Engineer and Team Lead}{Jun 2023 -- present}
+\begin{itemize}
+  \item \textbf{CyberFleet (production AGV fleet).} Lead engineer of the 3-engineer team (see Research Experience); also supervises R\&D interns.
+  \item \textbf{Jontro Soinik v1/v2 EOD ROVs.} Electrical and firmware lead across both generations: schematics, every controller and communication board (Altium/KiCad, milled in-house on a 3-axis CNC), power distribution and on-vehicle firmware. Trained Bangladesh Army operators on both.
+  \item \textbf{Jontro Soinik 2.0 (6-DOF mobile manipulator).} Led the control/software stack and the electrical integration (harness, power distribution, drive wiring, radio chain); mechanics by the Cybernetics mechanical team. Two units complete.
+  \item \textbf{BSJX1.0 EOD ROV (UN peacekeeping, Mali 2023).} Post-deployment communications and electrical fixes.
+  \item \textbf{SD15-N surveillance drone.} Designed the autonomous target-tracking pipeline (vision $\rightarrow$ MAVLink $\rightarrow$ Pixhawk).
 \end{itemize}
-\vspace{-6pt}
-
-\section{\textbf{Professional Experience}}
-  \resumeSubHeadingListStart
-    \resumeSubheading{Research and Development Unit, Cybernetics Hi-Tech Solutions (Pvt) Ltd}{Dhaka, Bangladesh}
-    {\textbf{R\&D Engineer and Team Lead} (June 2023 -- present)}{{}}
-    \begin{itemize}
-        \item \textbf{CyberFleet (production AGV fleet).} Architect and team lead: system architecture, FleetCore coordinator and distributed planner; led commissioning. Operating continuously at The Urmi Group RMG facility, Dhaka.
-
-        \item \textbf{Jontro Soinik v1 / v2 EOD ROVs.} Owned the electrical / firmware side across both generations --- schematic design, in-house PCB, power distribution, and on-vehicle firmware.
-
-        \item \textbf{BSJX1.0 EOD ROV (UN peacekeeping, Mali 2023).} Post-deployment comms and electrical fixes.
-
-        \item \textbf{Jontro Soinik 2.0 (6-DOF mobile manipulator).} Owned the control / software stack for the tracked tele-op platform.
-
-        \item \textbf{SD15-N target-tracking surveillance drone.} Designed the autonomous-tracking pipeline (vision $\rightarrow$ MAVLink $\rightarrow$ Pixhawk).
-
-        \item \textbf{Titan 550 industrial CoreXY 3D printer.} Two-iteration product build; the in-house fab loop that produces fixtures, brackets, and prototypes for every other platform on this list.
-
-        \item \textbf{In-house PCB \& CNC.} Designed all controller / communication boards across the ROV \& AGV platforms in Altium / KiCad and milled them in-house on a 3-axis CNC --- no external fab. Also: hybrid VTOL quad-plane prototype; real-time pet-food sorting line for an industrial-automation client.
-
-    \end{itemize}
-
-    \resumeSubheading{Comal Technologies (U.S. startup, remote)}{Dhaka, Bangladesh}
-    {\textbf{Founding Engineer} (May 2026 -- present)}{{}}
-    \begin{itemize}
-        \item \textbf{BEN smart-home product (pre-launch).} Co-inventor on the provisional patent listed above.
-
-        \item \textbf{Autonomous Bin Robot (design stage).} Tows a household wheeled cart to the kerb and back. Steel frame, sensor-placement optimisation, and a ROS~2 stack (lidar map + RTK GNSS localisation) simulated in Gazebo.
-    \end{itemize}
-
-    \resumeSubheading{Ulkasemi Pvt. Limited}{Dhaka, Bangladesh}
-    {Intern (Dec 2022 -- Mar 2023)}{{}}
-    \begin{itemize}
-        \item Worked on IC design using TSMC 180~nm and GPDK 90~nm technologies. \vspace{-2pt}
-        \item Developed a Wishbone bus interface in Verilog; validated a high-speed BiFET op-amp in Cadence Virtuoso.
-    \end{itemize}
-
-\resumeSubHeadingListEnd
-
-\vspace{2pt}
-%-----------MENTORING-----------------
-\section{\textbf{Mentoring and Leadership}}
-\begin{itemize}[leftmargin=*, itemsep=3.5pt, parsep=0pt, topsep=3pt]
-
-    \item \textbf{Team lead, CyberFleet.} Led the three-engineer team that built the production AGV fleet (2024 -- present).
-
-    \item \textbf{Intern supervision.} Supervises R\&D interns at Cybernetics, on open problems rather than closed exercises.
-
-    \item \textbf{Operator training and field hand-over.} Trained Bangladesh Army units on both EOD generations.
-
+\vspace{3pt}
+\entry{Comal Technologies (U.S. startup)}{Remote}
+      {Founding Engineer}{May 2026 -- present}
+\begin{itemize}
+  \item \textbf{Autonomous Bin Robot (design stage).} A fully autonomous robot that tows a household wheeled cart to the curb and back: steel frame, optimized sensor placement, and a ROS~2 stack with lidar-map and RTK GNSS localization. Building its Gazebo simulation.
+  \item \textbf{BEN smart-home product (pre-launch).} Co-inventor on the provisional patent application above.
+\end{itemize}
+\vspace{3pt}
+\entry{Ulkasemi Pvt. Ltd.}{Dhaka, Bangladesh}
+      {IC Design Intern}{Dec 2022 -- Mar 2023}
+\begin{itemize}
+  \item IC design in TSMC 180\,nm and GPDK 90\,nm; a Wishbone bus interface in Verilog; validated a high-speed BiFET op-amp in Cadence Virtuoso.
 \end{itemize}
 
-\vspace{2pt}
 %-----------UNDERGRAD PROJECTS-----------------
-\section{\textbf{Selected Undergraduate Projects}}
-\resumeSubHeadingListStart
-
-\resumeSubItem{5-DOF robotic arm (analytical IK)}{Designed in SolidWorks, 3D-printed on a self-built hobby printer using custom 3D-printed planetary gearboxes; closed-form analytical inverse-kinematics control on stepper motors.}
-\resumeSubItem{Autonomous GPS-waypoint delivery drone}{Mechanical design in SolidWorks, Arduino flight controller with PID stabilization, GPS-waypoint navigation, and a custom payload-deployment mechanism.}
-\resumeSubItem{RV32I multicycle RISC-V processor + Wishbone memory controller}{Custom Verilog implementation with full testbench verification; physical-layout exploration in Cadence at TSMC 180~nm.}
-\resumeSubItem{Regulated boost converter (TSMC 180~nm, Cadence)}{Schematic capture and physical layout of a voltage-regulated DC-DC boost converter.}
-\vspace{2pt}
-
-\resumeSubHeadingListEnd
-
-\vspace{2pt}
-%-----------SKILLS-----------------
-\section{\textbf{Skills Summary}}
-\begingroup
-\renewcommand{\resumeSubItem}[2]{\item\small{\textbf{#1}: #2}}
-\begin{itemize}[leftmargin=*, itemsep=3.5pt, parsep=0pt, topsep=3pt, partopsep=0pt]
-
-    \resumeSubItem{Robotics \& Middleware}{ROS 2 (Jazzy), MoveIt 2, ros2\_control, JointTrajectoryController, URDF / Xacro / SRDF, AprilTag, MAVLink, dronekit, pymavlink}
-
-    \resumeSubItem{Embedded \& MCU}{STM32 (HAL \& LL), ESP32, AVR, Arduino, ARM Cortex-M, Keil µVision, BigTreeTech 32-bit boards}
-
-    \resumeSubItem{Control \& Algorithms}{Closed-form analytical IK, Extended Kalman Filter, PID (cascaded, GA-tuned), S-curve motion profiling, distributed A* path planning, peer-aware spatiotemporal reservations}
-
-    \resumeSubItem{Flight, Vision \& Simulation}{ArduPilot, iNav, Betaflight, Pixhawk, YOLOv11n, OpenCV; MATLAB / Simulink, Cadence Virtuoso, PSPICE, Icarus Verilog, GTKWave}
-
-    \resumeSubItem{PCB, CAD \& Fabrication}{Altium Designer, KiCad, Autodesk Eagle, Proteus; SolidWorks; in-house 3-axis CNC milling; Marlin, Ultimaker Cura, FlatCAM, GRBL}
-
-    \resumeSubItem{Programming \& Docs}{Python, C, Embedded C, Verilog; \LaTeX, Jekyll (al-folio), Microsoft Office}
-
+\section{Selected Undergraduate Projects}
+\begin{itemize}
+  \item \textbf{5-DOF robotic arm (closed-form IK).} Designed in SolidWorks with custom 3D-printed planetary gearboxes, printed on a self-built printer; analytical inverse kinematics on stepper motors.
+  \item \textbf{GPS-waypoint delivery drone.} Arduino flight controller with PID stabilization, GPS-waypoint navigation and a custom payload release.
+  \item \textbf{RV32I multicycle RISC-V processor and Wishbone memory controller.} Verilog with full testbench verification; layout exploration in Cadence at TSMC 180\,nm.
 \end{itemize}
-\endgroup
 
-\vspace{2pt}
+%-----------SKILLS-----------------
+\section{Skills}
+\begin{itemize}
+  \item \textbf{Robotics:} ROS~2 (Jazzy, rclpy), MoveIt~2, ros2\_control, URDF/Xacro/SRDF, Gazebo, AprilTag, MAVLink/pymavlink, ArduPilot/Pixhawk
+  \item \textbf{Embedded:} STM32 (HAL/LL), ARM Cortex-M, ESP32, AVR; RS-485/Modbus RTU, CANopen (CiA-402), SBus, W5500 TCP/IP
+  \item \textbf{Methods:} closed-form IK, EKF, cascaded and cross-coupled PID with GA tuning, S-curve motion profiling, prioritized A* with spatiotemporal reservations
+  \item \textbf{Software:} Python, C, C++ (firmware), Verilog; Linux, Git, MATLAB/Simulink; OpenCV, YOLO11n
+  \item \textbf{Hardware and EDA:} Altium Designer, KiCad, Cadence Virtuoso, SolidWorks; in-house 3-axis CNC PCB milling
+\end{itemize}
+
 %-----------AWARDS-----------------
-\section{\textbf{Honors and Awards}}
-\begin{description}[font=$\bullet$]
-\item {University Merit Scholarship, BUET --- three times (Jan 2019, Jan 2020, Jan 2022)}
-\vspace{-6pt}
-\item {Dean's List Award, BUET --- every academic year (GPA 3.75+)}
-\vspace{-6pt}
-\item {University Stipend, BUET --- three times (Jan 2018, Jul 2018, Jul 2021)}
-\end{description}
-\vspace{-6pt}
+\section{Honors and Awards}
+\begin{itemize}
+  \item University Merit Scholarship, BUET (Jan 2019, Jan 2020, Jan 2022)
+  \item University Stipend, BUET (Jan 2018, Jul 2018, Jul 2021)
+  \item Dean's List Award, BUET, every academic year (GPA 3.75+)
+\end{itemize}
 
 \end{document}
