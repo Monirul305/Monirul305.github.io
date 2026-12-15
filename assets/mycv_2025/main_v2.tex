@@ -14,16 +14,16 @@
 
 \pagestyle{empty}
 \urlstyle{same}
-\raggedbottom
+\flushbottom
 \raggedright
 \setlength{\tabcolsep}{0pt}
 
 % Section headings
 \titleformat{\section}{\large\bfseries\raggedright}{}{0em}{}[\titlerule]
-\titlespacing*{\section}{0pt}{5.5pt}{3pt}
+\titlespacing*{\section}{0pt}{5.5pt plus 3pt}{3pt plus 1pt}
 
 % One spacing rule for every list
-\setlist[itemize]{leftmargin=1.1em,topsep=1pt,itemsep=1.5pt,parsep=0pt,partopsep=0pt}
+\setlist[itemize]{leftmargin=1.1em,topsep=1pt plus 1pt,itemsep=1.5pt plus 1.5pt,parsep=0pt,partopsep=0pt}
 
 % Two-row heading: name / location, then role / dates
 \newcommand{\entry}[4]{%
@@ -110,8 +110,7 @@ CGPA 3.85/4.00 (\textbf{3.98/4.00 in the final year}); ranked \textbf{25 of 189}
   \item M. S. Tanvir, \textbf{M. M. Islam}, M. Islam, ``A Dual-Network Feedback Communication System for Multi-Node Unmanned Robotic Control,'' \textit{submitted}, 2026.
   \item \textbf{M. M. Islam}$^{*}$, M. Islam, E. H. Saumik, ``Peer-Aware Distributed Path Planning for a Production-Deployed Multi-AGV Fleet in a Human-Occupied Garment Factory,'' \textit{in preparation}, 2026.
 \end{itemize}
-\needspace{4\baselineskip}
-{\small\textit{Peer-reviewed (earlier work)}}
+{\small\textit{Peer-reviewed (earlier work)}}\nopagebreak
 \begin{itemize}\interlinepenalty=10000
   \item M. S. Tanvir, F. A. Tonmoy, \textbf{M. M. Islam}, M. Islam, M. Hasan, R. U. R. Razeen, ``Optimizing Master-Slave Broadcast Communication in Multi-Node Network Using RS485 Standard,'' 27th Int.\ Conf.\ on Computer and Information Technology (ICCIT), IEEE, 2024. doi:~\href{https://doi.org/10.1109/ICCIT64611.2024.11022430}{10.1109/ICCIT64611.2024.11022430}
   \item H. Khan, \textbf{M. M. Islam}, R. I. Roya, S. N. Azad, M. Alam, ``Performance Analysis of an \(\alpha\)-Graphyne Nano-Field Effect Transistor,'' \textit{Micromachines}, MDPI, 2023. doi:~\href{https://doi.org/10.3390/mi14071385}{10.3390/mi14071385} (first four authors contributed equally)
@@ -128,6 +127,8 @@ CGPA 3.85/4.00 (\textbf{3.98/4.00 in the final year}); ranked \textbf{25 of 189}
   \item \textbf{Jontro Soinik 2.0 (6-DOF mobile manipulator).} Led the control/software stack and the electrical integration (harness, power distribution, drive wiring, radio chain); mechanics by the mechanical team. Two units complete.
   \item \textbf{BSJX1.0 EOD ROV (UN peacekeeping, Mali 2023).} Post-deployment communications and electrical fixes.
   \item \textbf{SD15-N surveillance drone.} Designed the autonomous target-tracking pipeline (vision $\rightarrow$ MAVLink $\rightarrow$ Pixhawk).
+  \item \textbf{Heavy-lift multirotor (design study).} Aerodynamic simulation plus a battery-sizing optimizer that finds feasible packs from payload, flight-time and motor data; released as an in-browser tool on the portfolio site.
+  \item \textbf{Titan 550 industrial CoreXY 3D printer.} Two-iteration product build; the in-house fabrication loop for fixtures, brackets and prototypes on most Cybernetics platforms.
 \end{itemize}
 \vspace{3pt}
 \entry{Comal Technologies (U.S. startup)}{Remote}
@@ -156,7 +157,14 @@ CGPA 3.85/4.00 (\textbf{3.98/4.00 in the final year}); ranked \textbf{25 of 189}
 \begin{itemize}
   \item \textbf{5-DOF robotic arm.} SolidWorks design, custom 3D-printed planetary gearboxes, closed-form IK on steppers.
   \item \textbf{GPS-waypoint delivery drone.} Arduino flight controller, PID stabilization, waypoint navigation, payload release.
-  \item \textbf{RV32I multicycle RISC-V processor + Wishbone memory controller.} Verilog, full testbench verification.
+  \item \textbf{RV32I multicycle RISC-V processor + Wishbone memory controller.} Verilog with full testbench verification; physical-layout exploration in Cadence at TSMC 180\,nm.
+\end{itemize}
+
+%-----------ACTIVITIES-----------------
+\section{Student Activities}
+\begin{itemize}
+  \item \textbf{Team Interplanetar, BUET Mars Rover Team} (2022 -- 2023). Designed the rover's power distribution and motor-driver circuits.
+  \item \textbf{BUET Robotics Society} (2022 -- 2023). Organizer and volunteer for inter-university robotics competitions.
 \end{itemize}
 
 %-----------SKILLS-----------------
@@ -193,4 +201,6 @@ CGPA 3.85/4.00 (\textbf{3.98/4.00 in the final year}); ranked \textbf{25 of 189}
   \href{mailto:rashed.noman@cyberneticsbd.com}{rashed.noman@cyberneticsbd.com}
 \end{minipage}
 
+% end the last page with a hard break (no \vfil) so flushbottom stretches it too
+\par\penalty-10000
 \end{document}
