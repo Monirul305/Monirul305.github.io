@@ -20,7 +20,7 @@
 
 % Section headings
 \titleformat{\section}{\large\bfseries\raggedright}{}{0em}{}[\titlerule]
-\titlespacing*{\section}{0pt}{7pt}{4pt}
+\titlespacing*{\section}{0pt}{5.5pt}{3pt}
 
 % One spacing rule for every list
 \setlist[itemize]{leftmargin=1.1em,topsep=1pt,itemsep=1.5pt,parsep=0pt,partopsep=0pt}
@@ -83,7 +83,7 @@ CGPA 3.85/4.00 (\textbf{3.98/4.00 in the final year}); ranked \textbf{25 of 189}
 
 %-----------RESEARCH EXPERIENCE-----------------
 \section{Research Experience}
-\begin{itemize}[itemsep=3pt]
+\begin{itemize}[itemsep=2pt]
 
   \item \textbf{Decentralized multi-robot path coordination, in production} \emph{(lead engineer, team of 3; 2024 -- present).}
   Three AGVs share an unfenced 68\,m garment-factory corridor with hundreds of workers, with \textbf{months of zero-collision operation}. Designed the architecture, the FleetCore coordinator and the per-robot A* planner: each robot publishes its timed path as reservations that peers check for vertex, swap and target conflicts, and a move that cannot be confirmed conflict-free waits. FleetCore handles dispatch, mutual exclusion and deadlock recovery.
@@ -122,8 +122,9 @@ CGPA 3.85/4.00 (\textbf{3.98/4.00 in the final year}); ranked \textbf{25 of 189}
 \entry{Cybernetics Hi-Tech Solutions, R\&D Unit}{Dhaka, Bangladesh}
       {R\&D Engineer and Team Lead}{Jun 2023 -- present}
 \begin{itemize}
-  \item \textbf{CyberFleet (production AGV fleet).} Architect and lead engineer: system architecture, FleetCore coordinator and distributed planner; led commissioning.
-  \item \textbf{Jontro Soinik v1/v2 EOD ROVs.} Electrical and firmware lead on both generations: schematics, every controller and communication board (Altium/KiCad, CNC-milled in-house), power distribution and firmware.
+  \item \textbf{CyberFleet (production AGV fleet).} Architect and lead engineer, from system design to commissioning.
+  \item \textbf{Jontro Soinik v1/v2 EOD ROVs.} Electrical and firmware lead: schematics, power distribution, firmware.
+  \item \textbf{In-house PCB design and fabrication.} Designed every controller and communication board on the Jontro Soinik v1/v2 ROVs in Altium/KiCad and milled them in-house on a 3-axis CNC, with no external fab.
   \item \textbf{Jontro Soinik 2.0 (6-DOF mobile manipulator).} Led the control/software stack and the electrical integration (harness, power distribution, drive wiring, radio chain); mechanics by the mechanical team. Two units complete.
   \item \textbf{BSJX1.0 EOD ROV (UN peacekeeping, Mali 2023).} Post-deployment communications and electrical fixes.
   \item \textbf{SD15-N surveillance drone.} Designed the autonomous target-tracking pipeline (vision $\rightarrow$ MAVLink $\rightarrow$ Pixhawk).
@@ -132,14 +133,14 @@ CGPA 3.85/4.00 (\textbf{3.98/4.00 in the final year}); ranked \textbf{25 of 189}
 \entry{Comal Technologies (U.S. startup)}{Remote}
       {Founding Engineer}{May 2026 -- present}
 \begin{itemize}
-  \item \textbf{Autonomous Bin Robot (design stage).} A fully autonomous robot that tows a household wheeled cart to the curb and back: steel frame, optimized sensor placement, and a ROS~2 stack with lidar-map and RTK GNSS localization. Building its Gazebo simulation.
+  \item \textbf{Autonomous Bin Robot (design stage).} Fully autonomous; tows a household wheeled cart to the curb and back. Steel frame, optimized sensor placement, ROS~2 stack (lidar map + RTK GNSS); building its Gazebo simulation.
   \item \textbf{BEN smart-home product (pre-launch).} Co-inventor on the provisional patent application above.
 \end{itemize}
 \vspace{3pt}
 \entry{Ulkasemi Pvt. Ltd.}{Dhaka, Bangladesh}
       {IC Design Intern}{Dec 2022 -- Mar 2023}
 \begin{itemize}
-  \item IC design in TSMC 180\,nm and GPDK 90\,nm; a Wishbone bus interface in Verilog; validated a high-speed BiFET op-amp in Cadence Virtuoso.
+  \item IC design (TSMC 180\,nm, GPDK 90\,nm); Wishbone bus interface in Verilog; BiFET op-amp validation in Cadence.
 \end{itemize}
 
 %-----------MENTORING-----------------
@@ -153,19 +154,21 @@ CGPA 3.85/4.00 (\textbf{3.98/4.00 in the final year}); ranked \textbf{25 of 189}
 %-----------UNDERGRAD PROJECTS-----------------
 \section{Selected Undergraduate Projects}
 \begin{itemize}
-  \item \textbf{5-DOF robotic arm (closed-form IK).} Designed in SolidWorks with custom 3D-printed planetary gearboxes, printed on a self-built printer; analytical inverse kinematics on stepper motors.
-  \item \textbf{GPS-waypoint delivery drone.} Arduino flight controller with PID stabilization, GPS-waypoint navigation and a custom payload release.
-  \item \textbf{RV32I multicycle RISC-V processor and Wishbone memory controller.} Verilog with full testbench verification; layout exploration in Cadence at TSMC 180\,nm.
+  \item \textbf{5-DOF robotic arm.} SolidWorks design, custom 3D-printed planetary gearboxes, closed-form IK on steppers.
+  \item \textbf{GPS-waypoint delivery drone.} Arduino flight controller, PID stabilization, waypoint navigation, payload release.
+  \item \textbf{RV32I multicycle RISC-V processor + Wishbone memory controller.} Verilog, full testbench verification.
 \end{itemize}
 
 %-----------SKILLS-----------------
 \section{Skills}
 \begin{itemize}
-  \item \textbf{Robotics:} ROS~2 (Jazzy, rclpy), MoveIt~2, ros2\_control, URDF/Xacro/SRDF, Gazebo, AprilTag, MAVLink/pymavlink, ArduPilot/Pixhawk
-  \item \textbf{Embedded:} STM32 (HAL/LL), ARM Cortex-M, ESP32, AVR; RS-485/Modbus RTU, CANopen (CiA-402), SBus, W5500 TCP/IP
-  \item \textbf{Methods:} closed-form IK, EKF, cascaded and cross-coupled PID with GA tuning, S-curve motion profiling, prioritized A* with spatiotemporal reservations
+  \item \textbf{Robotics:} ROS~2 (Jazzy, rclpy), MoveIt~2, ros2\_control, URDF/Xacro/SRDF, Gazebo, AprilTag
+  \item \textbf{Embedded and flight:} STM32 (HAL/LL), ARM Cortex-M, ESP32, AVR; ArduPilot/Pixhawk, MAVLink
+  \item \textbf{Interfaces:} RS-485/Modbus RTU, CANopen (CiA-402), SBus, W5500 TCP/IP, I\textsuperscript{2}C, SPI
+  \item \textbf{Methods:} closed-form IK, EKF, cascaded/cross-coupled PID (GA-tuned), S-curve profiling, reservation-based A*
   \item \textbf{Software:} Python, C, C++ (firmware), Verilog; Linux, Git, MATLAB/Simulink; OpenCV, YOLO11n
-  \item \textbf{Hardware and EDA:} Altium Designer, KiCad, Cadence Virtuoso, SolidWorks; in-house 3-axis CNC PCB milling
+  \item \textbf{PCB design:} Altium Designer, KiCad, Autodesk Eagle, Proteus; in-house CNC milling (FlatCAM, GRBL)
+  \item \textbf{CAD and EDA:} SolidWorks, Fusion~360; Cadence Virtuoso
 \end{itemize}
 
 %-----------AWARDS-----------------
@@ -175,5 +178,19 @@ CGPA 3.85/4.00 (\textbf{3.98/4.00 in the final year}); ranked \textbf{25 of 189}
   \item University Stipend, BUET (Jan 2018, Jul 2018, Jul 2021)
   \item Dean's List Award, BUET, every academic year (GPA 3.75+)
 \end{itemize}
+
+%-----------REFERENCES-----------------
+\section{References}
+\noindent
+\begin{minipage}[t]{0.5\textwidth}\raggedright
+  \textbf{Dr.\ Mahbub Alam}, Professor\\
+  Dept.\ of EEE, BUET, Dhaka-1000, Bangladesh\\
+  \href{mailto:mahbubalam@eee.buet.ac.bd}{mahbubalam@eee.buet.ac.bd}
+\end{minipage}%
+\begin{minipage}[t]{0.5\textwidth}\raggedright
+  \textbf{Mr.\ Rashed Mujib Noman}, Managing Director\\
+  Cybernetics Hi-Tech Solutions (Pvt) Ltd, Dhaka\\
+  \href{mailto:rashed.noman@cyberneticsbd.com}{rashed.noman@cyberneticsbd.com}
+\end{minipage}
 
 \end{document}
