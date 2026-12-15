@@ -298,6 +298,18 @@ layout: default
           </div>
         {% endif %}
 
+        <!-- Patent application (site-specific key, not in the JSON Resume schema); placed high for visibility -->
+        {% if site.data.resume.patents.size > 0 %}
+          <a class="anchor" id="patents"></a>
+          <div class="card mt-3 p-3">
+            <h3 class="card-title font-weight-medium">Patent Application</h3>
+            <div>
+              {% assign entries = site.data.resume.patents %}
+              {% include cv/publications.liquid %}
+            </div>
+          </div>
+        {% endif %}
+
         <!-- JSONResume Sections - Merge work and volunteer into Experience -->
         {% assign empty_array = '' | split: ',' %}
         {% assign work = site.data.resume.work | default: empty_array %}
@@ -358,18 +370,6 @@ layout: default
             <h3 class="card-title font-weight-medium">Publications</h3>
             <div>
               {% assign entries = site.data.resume.publications %}
-              {% include cv/publications.liquid %}
-            </div>
-          </div>
-        {% endif %}
-
-        <!-- Patents (site-specific key, not in the JSON Resume schema) -->
-        {% if site.data.resume.patents.size > 0 %}
-          <a class="anchor" id="patents"></a>
-          <div class="card mt-3 p-3">
-            <h3 class="card-title font-weight-medium">Patents</h3>
-            <div>
-              {% assign entries = site.data.resume.patents %}
               {% include cv/publications.liquid %}
             </div>
           </div>
