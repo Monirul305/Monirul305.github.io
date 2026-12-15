@@ -244,7 +244,7 @@ ninja.data = [{
               window.location.href = "/projects/20_dc_power_supply/";
             },},{id: "projects-autonomous-bin-robot",
           title: 'Autonomous Bin Robot',
-          description: "A compact, fully autonomous robot that takes a household&#39;s wheelie bin to the kerb the evening before collection, and brings it back afterwards. Lidar map localisation fused with RTK GNSS; ROS 2 autonomy stack developed in Gazebo simulation. Design-stage project, 2026.",
+          description: "A compact, fully autonomous robot that takes a household&#39;s wheelie bin to the kerb the evening before collection, and brings it back afterwards. Lidar map localisation fused with RTK GNSS; ROS 2 autonomy stack being developed in Gazebo simulation. Design complete; manufacturing in progress (2026).",
           section: "Projects",handler: () => {
               window.location.href = "/projects/21_bin_robot/";
             },},{id: "projects-optical-mark-recognition-omr-machine-built-entirely-from-discrete-digital-logic",
