@@ -32,7 +32,7 @@ ninja.data = [{
           },
         },{id: "nav-cv",
           title: "cv",
-          description: "R&amp;D Engineer &amp; Team Lead at Cybernetics Hi-Tech Solutions · B.Sc. EEE, BUET (CGPA 3.85 / 4.00, ranked 25 / 189, awarded with Honours) · production-deployed 3-robot AGV fleet, 6-DOF mobile manipulator, and EOD ROVs in UN peacekeeping service · two co-authored peer-reviewed papers (MDPI 2023, IEEE ICCIT 2024) plus first-author manuscript submitted on GA-tuned multi-rate cross-coupled BLDC synchronisation · co-inventor on a U.S. provisional patent application · seeking PhD positions for Fall 2027. Click the PDF icon (top right) for the printable version.",
+          description: "R&amp;D Engineer &amp; Team Lead at Cybernetics Hi-Tech Solutions · B.Sc. EEE, BUET (CGPA 3.85 / 4.00, ranked 25 / 189, with Honors) · 3-robot AGV fleet in production, 6-DOF mobile manipulator, and EOD ROVs (Peruvian Armed Forces; UN peacekeeping, DR Congo) · two co-authored peer-reviewed papers (MDPI 2023, IEEE ICCIT 2024) plus first-author manuscript submitted on GA-tuned multi-rate cross-coupled BLDC synchronization · co-inventor on a U.S. provisional patent application · seeking PhD positions for Fall 2027. Click the PDF icon (top right) for the printable version.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
@@ -121,8 +121,8 @@ ninja.data = [{
           section: "News",},{id: "news-paper-published-in-micromachines-mdpi-performance-analysis-of-an-α-graphyne-nano-field-effect-transistor-doi",
           title: 'Paper published in Micromachines (MDPI): Performance Analysis of an α-Graphyne Nano-Field Effect Transistor....',
           description: "",
-          section: "News",},{id: "news-jontro-soinik-v1-is-now-deployed-under-the-un-peacekeeping-mission-in-the-republic-of-mali-among-the-first-made-in-bangladesh-robotic-platforms-in-active-un-service",
-          title: 'Jontro Soinik v1 is now deployed under the UN Peacekeeping Mission in the...',
+          section: "News",},{id: "news-jontro-soinik-v1-was-handed-over-by-the-bangladesh-army-to-the-peruvian-armed-forces",
+          title: 'Jontro Soinik v1 was handed over by the Bangladesh Army to the Peruvian...',
           description: "",
           section: "News",},{id: "news-paper-published-at-ieee-iccit-2024-optimizing-master-slave-broadcast-communication-in-multi-node-networks-using-rs485-standard-doi",
           title: 'Paper published at IEEE ICCIT 2024: Optimizing Master-Slave Broadcast Communication in Multi-Node Networks...',
@@ -152,8 +152,8 @@ ninja.data = [{
           description: "Full real-time control stack for a 6-DOF arm + 2-DOF anti-flipper arm on a tracked base. Custom closed-form analytical IK replacing MoveIt&#39;s KDL solver, singularity-aware turret scaling, and a 50 Hz cubic command stream driving seven CiA-402 drives over CANopen. 215 passing tests.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/02_manipulator/";
-            },},{id: "projects-indigenous-eod-rov-family-un-peacekeeping-deployment-mali-congo",
-          title: 'Indigenous EOD ROV Family — UN Peacekeeping Deployment (Mali, Congo)',
+            },},{id: "projects-indigenous-eod-rov-family-peru-handover-and-un-peacekeeping-dr-congo",
+          title: 'Indigenous EOD ROV Family — Peru Handover and UN Peacekeeping (DR Congo)',
           description: "Jontro Soinik v1 and v2 — Bangladesh&#39;s 2nd and 3rd generation EOD ROVs. Army-tested, UN-deployed. Star → custom-bus communication evolution, S-curve arm motion, differential-drive synchronization, custom PCBs.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/03_soinik_rov/";
@@ -244,7 +244,7 @@ ninja.data = [{
               window.location.href = "/projects/20_dc_power_supply/";
             },},{id: "projects-autonomous-bin-robot",
           title: 'Autonomous Bin Robot',
-          description: "A compact autonomous robot that takes a household&#39;s wheelie bin to the kerb the evening before collection, and brings it back afterwards. Lidar map localisation fused with RTK GNSS; ROS 2 autonomy stack developed in Gazebo simulation. Design-stage project, 2026.",
+          description: "A compact, fully autonomous robot that takes a household&#39;s wheelie bin to the kerb the evening before collection, and brings it back afterwards. Lidar map localisation fused with RTK GNSS; ROS 2 autonomy stack developed in Gazebo simulation. Design-stage project, 2026.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/21_bin_robot/";
             },},{id: "projects-optical-mark-recognition-omr-machine-built-entirely-from-discrete-digital-logic",
